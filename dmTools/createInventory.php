@@ -4,8 +4,7 @@
 ?>
 
 <div class="standardBackground">
-	<span><label> Create New From Loot List</label><input type="text"></input><input type="button" value="Create" onclick="createNewFromLootList(this.previousSibling)"></input></span>
-	<span><label> Add Elements From Loot List</label><input type="text"></input><input type="button" value="Create" onclick="addElementsFromLootList(this.previousSibling)"></input></span>
+	<span><label> From Loot List</label><input type="text"></input><input type="button" value="Create" onclick="createNewFromLootList(this.previousSibling)"></input><input type="button" value="Add" onclick="addElementsFromLootList(this.previousSibling.previousSibling)"></span>
 
 	<br>
 	<span><label> Create New</label><input type="button" value="Create" onclick="createNewInventory()"></input></span>
@@ -46,13 +45,15 @@ function createNewInventory()
 
 function populateLootList()
 {
-	newInventory = {};
 	//create basic inventory from template
 	//populate with different params
-	newInventory.name = lootList.name;
-	newInventory.type = lootList.type;
-	newInventory.capacity = lootList.capacity;
-	newInventory.items = [];
+	if(newInventory.name == undefined)
+	{
+		newInventory.name = lootList.name;
+		newInventory.type = lootList.type;
+		newInventory.capacity = lootList.capacity;
+		newInventory.items = [];
+	}
 	
 	for(const lootListItem of lootList.items)
 	{
@@ -99,6 +100,44 @@ function populateLootList()
 		}
 	}
 	populateInventory(newInventory,InventoryDisplay);
+}
+
+function addItemToInventoryData(template)
+{
+	let currentInventory = constructDataInventory();
+	addObjectToItems(currentInventory.items,template);
+	clearInventory();
+	populateInventory(currentInventory,InventoryDisplay);
+}
+
+function addTemplateData()
+{
+	let template = JSON.parse(this.responseText);
+	let templateRequestingSpan = document.getElementsByClassName('templateRequestingSpan')[0];
+	let generateAmount = templateRequestingSpan.getElementsByClassName('genAmountField')[0].value;
+	let chance = templateRequestingSpan.getElementsByClassName('chanceField')[0].value;
+	
+	let amountGenerated = 0;
+	for(let i =0;i< generateAmount;i++)
+	{
+		let roll = (Math.random())*100.0;
+		if(roll < chance)
+		{
+			amountGenerated ++;
+		}
+	}
+	if(amountGenerated ==0) ;
+	else if(amountGenerated == 1)
+	{
+		addItemToInventoryData(template)
+	}
+	else
+	{
+		template.count = amountGenerated;
+		addItemToInventoryData(template);
+	}
+	
+	templateRequestingSpan.parentElement.removeChild(templateRequestingSpan);
 }
 
 
@@ -224,6 +263,7 @@ function getAllTemplatesAddAllItems(lootListIn)
 
 function addElementsFromLootList(element)
 {
+	clearInventory();
 	const ajaxRequest = new XMLHttpRequest();
 	ajaxRequest.open("POST","dmTools/readLootListFile.php");
 	ajaxRequest.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
@@ -233,7 +273,7 @@ function addElementsFromLootList(element)
 
 function createNewFromLootList(element)
 {
-	clearInventory();
+	newInventory = {};
 	addElementsFromLootList(element);
 }
 
@@ -267,7 +307,7 @@ function refreshThis()
 	location.reload();
 }
 
-function addInventory(element)
+function constructDataInventory()
 {
 	if(InventoryDisplay.children.length < 4)
 	{
@@ -324,8 +364,14 @@ function addInventory(element)
 		}
 		
 	}
+	return newInventory;
+}
+
+function addInventory(element)
+{
+	let inventory = constructDataInventory();
 	
-	sendInventory(newInventory);
+	sendInventory(inventory);
 }
 
 </script>

@@ -82,32 +82,6 @@ foreach($currentInventory->items  as $item){
 <button onclick=updateInventory()>update</button>
 <button onclick=clearInventory()>clear</button>
 
-<template id="requestTemplateTemplate">
-	<li class="templateRequestingSpan"><span class="removeClickable" onclick="deleteItem(this);" ></span><span class="listCaret objectName" onclick="toggleCaret(this);">REQUESTING TEMPLATE ITEM</span>
-		<ul>
-		<li class="standardBackground listItemContent"><span class="removeClickable" onclick="deleteItem(this);" ></span><input class="inputkey" type="text" value='template'></input><span class="spacer" ></span> 
-		<input class="inputvalue nameField" type="text" value='Change Name' ></input>
-		</li>
-		<li class="standardBackground listItemContent"><span class="removeClickable" onclick="deleteItem(this);" ></span><input class="inputkey" type="text" value='generateAmount'></input><span class="spacer" ></span> 
-		<input class="inputvalue genAmountField" type="text" value='1' ></input>
-		</li>
-		<li class="standardBackground listItemContent"><span class="removeClickable" onclick="deleteItem(this);" ></span><input class="inputkey" type="text" value='chance'></input><span class="spacer" ></span> 
-		<input class="inputvalue chanceField" type="text" value='100' ></input>
-		</li>
-		<li class="standardBackground"><button onclick="performTemplateRequest(this);"> Request Template Item</button></li>
-		</ul>
-	</li>
-</template>
-
-<template id="requestLootListTemplate">
-	<li class='lootListRequestingSpan'><span class="removeClickable" onclick="deleteItem(this);" ></span><span class="listCaret objectName" onclick="toggleCaret(this);">REQUESTING LOOT LIST</span>
-		<ul >
-		<li class="standardBackground listItemContent"><span class="removeClickable" onclick="deleteItem(this);" ></span><input class="inputkey" type="text" value='lootList'></input><span class="spacer" ></span> 
-		<input class="inputvalue nameField" type="text" value='Change Name' onchange="updateSpanName(this)"></input>
-		<li class="standardBackground"><button  onclick="performLootListRequest(this);"> Request Loot List</button></li>
-		</ul>
-	</li>
-</template>
 
 <script>
 	
@@ -144,17 +118,6 @@ foreach($currentInventory->items  as $item){
 		updateJsonAjaxRefreshPage(currentInventoryObject,oldFilename,"<?php echo $_REQUEST['inventory'] ?>"+".json");
 	}
 	
-	function addTemplateJsonObjectTemplate(element)
-	{
-		console.log(element);
-		let clickable = element.parentElement;
-		let parentList = clickable.parentElement;
-
-		parentList.removeChild(clickable);
-		parentList.append(document.importNode(requestTemplateTemplate.content,true));
-		parentList.append(clickable);
-	}
-
 
 	function addTemplateJsonObjectLootList(element)
 	{
@@ -165,6 +128,7 @@ foreach($currentInventory->items  as $item){
 		parentList.append(document.importNode(requestLootListTemplate.content,true));
 		parentList.append(clickable);
 	}
+
 	
 	function addItemToList(item)
 	{
