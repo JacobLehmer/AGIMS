@@ -15,14 +15,17 @@ font-family: "MedievalSharp",cursive;
 
 .someSpace
 {
-	margin:2px;
-	padding:5px;
+	padding:1%;
+	margin:1%;
+	line-height: 160%;
+		width:fit-content;
+
 }
 
 .standardBackground
 {
 	border: 1px solid black;
-		width:fit-content;
+	width:fit-content;
 
 }
 

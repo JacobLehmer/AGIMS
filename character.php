@@ -28,13 +28,13 @@ foreach($inventory->items  as $item){
 	?>
 	<li><span class="listCaret objectName" onclick="toggleCaret(this);"><?php echo $item->name ?></span>
 		<ul class="nestedList">
-			<li class=" listItemContent someSpace"><span class="standardBackground someSpace">Name</span><span class="standardBackground someSpace"><?php echo $item->name ?></span></li>
-			<li class=" listItemContent someSpace"><span class="standardBackground someSpace">Weight</span><span class="standardBackground someSpace"><?php echo $item->weight ?></span></li>
-			<li class=" listItemContent someSpace"><span class="standardBackground someSpace">Description</span><span class="standardBackground someSpace"><?php echo $item->description ?></span></li>
+			<li class="standardBackground listItemContent someSpace"><span >Name: <?php echo $item->name ?></span></li>
+			<li class="standardBackground listItemContent someSpace"><span>Weight: <?php echo $item->weight ?></span></li>
+			<li class="standardBackground listItemContent someSpace"><span >Description:</span><p ><?php echo $item->description ?></p></li>
 			<?php 
 				if($count > 1)
 				{?>
-					<li  class=" listItemContent someSpace"><span class="standardBackground  someSpace">Count</span><span class="standardBackground  someSpace"><?php echo $count ?></span></li>
+					<li  class="standardBackground listItemContent someSpace"><span>Count: <?php echo $count ?></span></li>
 					<?php
 				}
 			?>
