@@ -1,0 +1,317 @@
+body {
+	background-image: url(medevalPaper.png);
+	font-family: "MedievalSharp",cursive;
+}
+
+input
+{
+font-family: "MedievalSharp",cursive;
+}
+
+button
+{
+font-family: "MedievalSharp",cursive;
+}
+
+.someSpace
+{
+	margin:2px;
+	padding:5px;
+}
+
+.standardBackground
+{
+	border: 1px solid black;
+		width:fit-content;
+
+}
+
+.gridDisplay
+{
+	display: flex;
+	flex-direction: column;
+}
+
+.gridDisplayRow
+{
+	display: flex;
+	flex-direction:row;
+	flex-wrap: nowrap;
+	margin-top :10px;
+}
+
+.gridDisplayRow label 
+{
+	margin-right :10px;
+	text-align: center;
+	padding: 10px;
+}
+
+.gridDisplayRowItem
+{
+	margin-right :10px;
+	text-align: center;
+	padding: 10px;
+	margin: 5px;
+}
+
+
+.mainSectionHolder
+{
+	display:flex;
+	align-items:flex-start;
+}
+
+.mainSection
+{
+	border: 2px solid black;
+	margin: 4px;
+	padding:5px;
+	display: inline-block;
+	width:fit-content;
+}
+
+.dmInventoryOption {
+	border: 1px solid gray;
+	padding: 10px;
+}
+
+
+
+ul {
+  list-style-type: none;
+}
+
+.transferring {
+	font-style: italic;
+}
+
+.directory {
+font-size:20;
+}
+
+.addtemplateField {
+  cursor: pointer;
+  user-select: none; 
+}
+
+.addtemplateField::before {
+  content: "\2295";
+  color: black;
+  display: inline-block;
+  margin-right: 6px;
+}
+
+.removeClickable::before {
+	content: "\2296";
+	color: black;
+	cursor: pointer;
+	display: inline-block;
+	margin-right:6px;
+	user-select:none;
+}
+
+.refreshSpan {
+  cursor: pointer;
+  user-select: none; 
+}
+
+.refreshSpan::before {
+  content: "\21BB";
+  color: black;
+}
+
+.listTop {
+  margin: 0;
+  padding: 0;
+}
+
+.listCaret {
+  cursor: pointer;
+  user-select: none; 
+}
+
+.listCaret::before {
+  content: "\25B6"; 
+  color: black;
+  display: inline-block;
+  margin-right: 6px;
+}
+
+.listCaret-down::before {
+  transform: rotate(90deg);
+}
+
+.nestedList {
+  display: none;
+}
+
+.active {
+  display: block;
+}
+
+.spacer {
+	min-width:3px;
+}
+
+
+.traitsRanged
+{
+	background: rgba(255, 128, 0, 0.5)
+}
+.traitsMelee
+{
+	background: rgba(255, 0, 0, 0.5)
+}
+.traitsSpeed
+{
+	background: rgba(0, 255, 255, 0.5)
+}
+
+.traitsMagic
+{
+	background: rgba(128, 0, 128, 0.5)
+}
+
+.traitsDefense
+{
+	background: rgba(65, 0, 255, 0.5)
+}
+
+.traitsSupport
+{
+	background: rgba(0, 255, 128, 0.5)
+}
+
+.traitsCreativity
+{
+	background: rgba(255, 255, 0, 0.5)
+}
+.traitsLogistics
+{
+	background: rgba(128, 128, 0, 0.5)
+}
+.traitsProblemSolving
+{
+	background: rgba(0, 0, 255, 0.5)
+}
+.traitsSociety
+{
+	background: rgba(255, 0, 255, 0.5)
+}
+
+.description {
+	position: relative;
+	border: 1px solid black;
+}
+.description span {
+	visibility: hidden;
+	width: 10em;
+	background-image: url(medevalPaper.png);
+	text-align: center;
+	border-radius: 6px;
+	padding: 5px 0;
+	position: absolute;
+	z-index: 9;
+	top: -1em;
+	left:  100%;
+	margin-left:1em;
+	opacity: 0;
+	transition: opacity .25s;
+}
+.description span::after {
+	content: "";
+	position: absolute;
+	top: 1.5em;
+	right: 100%;
+	margin-top: -5px;
+	border-width: 5px;
+
+	border-style: solid;
+	border-color: transparent black transparent transparent;
+}
+.description input {
+	display:none;
+}
+.description input:checked+span {
+	visibility: visible;
+	opacity: 1;
+}
+
+.popup {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.popup .popuptext {
+  visibility: hidden;
+  width: 160px;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 8px 0;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  margin-left: -80px;
+}
+
+.popup .popuptext::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: #555 transparent transparent transparent;
+}
+
+.popup .show {
+  visibility: visible;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s
+}
+
+@-webkit-keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity:1 ;}
+}
+
+.lootListsAndTemplatesDisplay
+{
+	float:right;
+	display: flex;
+	gap:10px;
+	border: 1px solid black;
+	overflow: scroll;
+	width:50%;
+	height:50%;
+}
+
+.lootListsDisplay
+{
+	flex: 1;
+}
+
+.lootListsDisplay > h3
+{
+}
+
+.templateDisplay
+{
+	flex: 1; 
+
+}

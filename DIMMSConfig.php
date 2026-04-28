@@ -1,0 +1,3 @@
+<?php
+$DIMMSLocation = "S:/DnDInventoryManagementSystem";
+?>
