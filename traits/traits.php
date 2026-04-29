@@ -7,6 +7,21 @@
 
 </head>
 <body>
+<?php
+session_start();
+if(isset($_SESSION['currentCharacter']))
+{
+	?>
+	<div class="gridDisplayRow">
+		<form action="/character.php">
+		<input type="submit" value="Back To Inventory"></input>
+		<input type="hidden" name="name" value="<?php echo $_SESSION['currentCharacter']->name ?>"></input>
+		</form>
+	</div>
+	<?php
+}
+?>
+
 <h1>Unnamed TTRPG Traits Page</h2>
 
 <div class="gridDisplay">

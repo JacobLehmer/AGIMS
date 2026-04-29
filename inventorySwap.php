@@ -64,13 +64,13 @@ foreach($startedInventory->items  as $item){
 	?>
 	<li onclick="swapLeftToRight(this)" >
 		<ul class="itemListingHtml standardBackground someSpace">
-			<li class=" listItemContent someSpace"><Span class="standardBackground someSpace">Name</Span><span class="name standardBackground someSpace"><?php echo $item->name ?></span></li>
-			<li class=" listItemContent someSpace"><Span class="standardBackground someSpace">Weight</Span><span class="weight standardBackground someSpace"><?php echo $item->weight ?></span></li>
-			<li class=" listItemContent someSpace"><Span class="standardBackground someSpace">Description</Span><span class="description standardBackground someSpace"><?php echo $item->description ?></span></li>
+			<li class="standardBackground listItemContent someSpace"><span >Name: <span class='name'><?php echo $item->name ?></span></span></li>
+			<li class="standardBackground listItemContent someSpace"><span>Weight: <span class='weight'><?php echo $item->weight ?></span></span></li>
+			<li class="standardBackground listItemContent someSpace"><span >Description:</span><p class='description'><?php echo $item->description ?></p></li>
 			<?php 
 				if($count > 1)
 				{?>
-					<li class="popup listItemContent someSpace"><Span class="standardBackground someSpace">Count</Span><span class="count standardBackground someSpace"><?php echo $count ?></span>
+					<li class="standardBackground popup listItemContent someSpace"><span >Count: <span class="count"><?php echo $count ?></span></span>
 					<span class="popuptext">
 						<input type="number" class="countSelector" min="1" max="<?php echo $count ?>" value="0"></input>
 						<input type="submit" class="confirmationButton" onclick="confirmAmount(this)" value="Confirm"></input>
@@ -105,15 +105,15 @@ foreach($foundInventory->items  as $item){
 	?>
 	<li onclick="swapRightToLeft(this)">
 		<ul class="itemListingHtml standardBackground someSpace">
-			<li class=" listItemContent someSpace"><Span class="standardBackground someSpace">Name</Span><span class="name standardBackground someSpace"><?php echo $item->name ?></span></li>
-			<li class=" listItemContent someSpace"><Span class="standardBackground someSpace">Weight</Span><span class="weight standardBackground someSpace"><?php echo $item->weight ?></span></li>
-			<li class=" listItemContent someSpace"><Span class="standardBackground someSpace">Description</Span><span class="description standardBackground someSpace"><?php echo $item->description ?></span></li>
+			<li class="standardBackground listItemContent someSpace"><span >Name: <span class='name'><?php echo $item->name ?></span></span></li>
+			<li class="standardBackground listItemContent someSpace"><span>Weight: <span class='weight'><?php echo $item->weight ?></span></span></li>
+			<li class="standardBackground listItemContent someSpace"><span >Description:</span><p class='description'><?php echo $item->description ?></p></li>
 			<?php 
 			if($count > 1)
 			{?>
-				<li class="popup  listItemContent someSpace" ><Span class="standardBackground someSpace">Count</Span><span class="count  standardBackground someSpace"><?php echo $count ?></span>
+				<li class="standardBackground popup listItemContent someSpace"><span >Count: <span class="count"><?php echo $count ?></span></span>
 					<span class="popuptext">
-						<input type="number" class="countSelector" min="1" max="<?php echo $count ?>" value="0"></input>
+						<input type="number" class="countSelector" step="1" min="1" max="<?php echo $count ?>" value="0"></input>
 						<input type="submit" class="confirmationButton" onclick="confirmAmount(this)" value="Confirm"></input>
 						<input type="submit" onclick="cancelMultiTransfer(this)" value="Cancel"></input>
 					</span>
@@ -132,12 +132,13 @@ foreach($foundInventory->items  as $item){
 <button onclick="submitInventoryList()">Confirm</button>
 
 <template id="countSpanTemplate">
-	<li class="popup"><Span>Count</Span><span class="count">NaN</span>
+	<li class="standardBackground popup listItemContent someSpace"><span >Count: <span class="count">NAN</span></span>
 					<span class="popuptext">
-						<input type="number" class="countSelector" min="1" max="" value="0"></input>
+						<input type="number" class="countSelector" step="1" min="1" max="<?php echo $count ?>" value="0"></input>
 						<input type="submit" class="confirmationButton" onclick="confirmAmount(this)" value="Confirm"></input>
 						<input type="submit" onclick="cancelMultiTransfer(this)" value="Cancel"></input>
 					</span>
+				</li>
 				</li>
 </template>
 
@@ -173,6 +174,13 @@ function updateWeights()
 function confirmAmount(buttonElement)
 {
 	var dataInput = buttonElement.parentElement.getElementsByClassName('countSelector')[0];
+	dataInput.value = Math.round(dataInput.value);
+	if(dataInput.value <= 0)
+	{
+		dataInput.value = 1;
+		cancelMultiTransfer(buttonElement);
+		return;
+	}
 	if(Number.parseInt(dataInput.value) < Number.parseInt(dataInput.min)) dataInput.value = dataInput.min;
 	if(Number.parseInt(dataInput.value) > Number.parseInt(dataInput.max))
 	{
@@ -302,7 +310,7 @@ function swapGeneral(addToList,listItem,InventoryToWeight,InventoryToCapacity, I
 		let newlistItem = listItem.cloneNode(true);
 		if(currentItemCount == 1)
 		{
-			let listItemContainingSpan = listItem.querySelector('.count').parentElement;
+			let listItemContainingSpan = listItem.querySelector('.count').parentElement.parentElement;
 			//console.log(listItemContainingSpan);
 			listItemContainingSpan.parentElement.removeChild(listItemContainingSpan);
 		}
@@ -323,7 +331,7 @@ function swapGeneral(addToList,listItem,InventoryToWeight,InventoryToCapacity, I
 		}
 		else
 		{
-			let listItemContainingSpan = newlistItem.querySelector('.count').parentElement;
+			let listItemContainingSpan = newlistItem.querySelector('.count').parentElement.parentElement;
 			listItemContainingSpan.parentElement.removeChild(listItemContainingSpan);
 		}
 		//if(listItem.querySelector('.count').textContent == '0')
@@ -366,14 +374,13 @@ function addItemToHtml(toAddToHTML, itemToAdd, countToAdd)
 		{	
 			if(listItem.querySelector('.count') == null)
 			{
-				
 				listItem.getElementsByClassName("itemListingHtml ")[0].append(document.importNode(countSpanTemplate.content,true));
 				listItem.querySelector('.count').textContent = 1+Number.parseInt(countToAdd);
 				listItem.querySelector('.countSelector').max = 1+Number.parseInt(countToAdd);
 				listItem.querySelector('.countSelector').value = 0;
 			}
 			else
-			{
+			{				
 				listItem.querySelector('.count').textContent = Number.parseInt(listItem.querySelector('.count').textContent)+ Number.parseInt(countToAdd);
 			}
 			return;

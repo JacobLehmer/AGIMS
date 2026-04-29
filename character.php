@@ -6,6 +6,23 @@ include 'dmTools/templates.php';
 $inventory = json_decode(file_get_contents($_SESSION['currentCharacterInventoryFile']));
 
 ?>
+
+<span class='headerRow'>
+<form action = "/" method="get">
+<input type="submit" value="Log Out"/>
+</form>
+<form action = "magic.php" method="get">
+	<input type="submit" value="Magic Calculator"/>
+</form>
+
+<form action = "rules.php" method="get">
+	<input type="submit" value="Rules"/>
+</form>
+
+<form action = "traits/traits.php" method="get">
+	<input type="submit" value="Traits"/>
+</form>
+</span>
 <h1><?php echo $_REQUEST['name'] ?> </h2>
 
 <form action = "/looting.php" method="get">

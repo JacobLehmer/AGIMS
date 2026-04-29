@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -7,6 +9,23 @@
 
 </head>
 <body>
+
+<?php
+session_start();
+if(isset($_SESSION['currentCharacter']))
+{
+	?>
+	<div class="gridDisplayRow">
+		<form action="/character.php">
+		<input type="submit" value="Back To Inventory"></input>
+		<input type="hidden" name="name" value="<?php echo $_SESSION['currentCharacter']->name ?>"></input>
+		</form>
+	</div>
+	<?php
+}
+?>
+
+
 <h1>MAGIC CALCULATOR</h2>
 <label for='effectSelect'>Effect</label>
 <select id='effectSelect' >
@@ -64,9 +83,27 @@
 	<option value='agility'>Agility</option>
 </select>
 <br>
+<label for='armorSave'>Armor Save</label>
+<input type='numeric' id='armorSave' value=2></input>
+<br>
 <button onclick='calculateWhats()'>Calculate</button>
 <div id='resultsGoHere'>
 </div>
+
+<template id="blastEffectTable">
+	<table>
+	<tr>
+		<th colspan="2">
+			BLAST EFFECTS TABLE
+		</th>
+	</tr>
+	<tr>
+		<th>Distance From Center</th>
+		<th>Effect Intensity</th>
+	</tr>
+	</table>
+</template>
+
 </body>
 <script>
 	let blastTable=[];
@@ -128,7 +165,7 @@
 			case 'cone': return Math.PI*(effectSizePrimary.value*effectSizePrimary.value)/(360.0/effectSizeSecondary.value);
 			case 'uniformSquare': return effectSizePrimary.value*effectSizePrimary.value;
 			case 'uniformCircle': return Math.PI*(effectSizePrimary.value*effectSizePrimary.value);
-			case 'freeform': effectSizePrimary.value*2;
+			case 'freeform': return effectSizePrimary.value*2;
 		}
 	}
 
@@ -138,22 +175,35 @@
 		let EffectSizeScaling = getEffectSizeScaling();
 		let saveModScaling = saveModScalingTable[saveSelection.value];
 		let intensityScaling = effectSizeSelect.value == 'blast' ? 1 : intensity.value;
-		let independantEffectLocationsScaling = targeting.value*targeting.value;
-		let distanceScaling = Math.floor(distance.value/6) + 1;
+		let independantEffectLocationsScaling = targeting.value;
+		let distanceScaling = Math.ceil(distance.value/6) + 1;
 		let durationScaling = duration.value;
 		let armorPenetration = parseInt(apReduction.value) + 1;
+		let armorDevalue= parseInt(armorSave.value);
+		armorDevalue = armorDevalue <= 1 ? armorDevalue = 0 : armorDevalue - 2;
+	
+		let armorReduction = 1 + armorDevalue*.25;
 		
-		
-		let whatTotalCost = effectBase*EffectSizeScaling*saveModScaling*intensityScaling*independantEffectLocationsScaling*distanceScaling*durationScaling*armorPenetration;
-		resultsGoHere.innerHTML = whatTotalCost + " Whats";
+		let whatTotalCost = effectBase*EffectSizeScaling*saveModScaling*intensityScaling*independantEffectLocationsScaling*distanceScaling*durationScaling*armorPenetration*armorReduction;
+		resultsGoHere.innerHTML = Math.floor(whatTotalCost) + " Whats";
 		if(effectSizeSelect.value == 'blast')
 		{
+		
+			resultsGoHere.appendChild(document.importNode(blastEffectTable.content,true));
+
+			let blastTableHTML = resultsGoHere.lastElementChild;
 			for(let blastRingIndex =0; blastRingIndex < blastTable.length;blastRingIndex++)
 			{
-				let paragraph = document.createElement("p");
+				let row = document.createElement("tr");
+				let range = document.createElement("td");
+				let effect = document.createElement("td");
+			
+				range.innerHTML = (blastRingIndex+1)*.5;
+				effect.innerHTML = (blastTable[blastRingIndex]);
 		
-				paragraph.innerHTML =(blastRingIndex+1)*.5 + ' inch :' + blastTable[blastRingIndex];
-				resultsGoHere.appendChild(paragraph);
+				row.appendChild(range);
+				row.appendChild(effect);
+				blastTableHTML.appendChild(row);
 			}
 		}
 	}

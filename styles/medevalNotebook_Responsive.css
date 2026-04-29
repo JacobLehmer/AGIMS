@@ -8,6 +8,16 @@ input
 font-family: "MedievalSharp",cursive;
 }
 
+option
+{
+font-family: "MedievalSharp",cursive;
+}
+
+select
+{
+font-family: "MedievalSharp",cursive;
+}
+
 button
 {
 font-family: "MedievalSharp",cursive;
@@ -79,6 +89,11 @@ font-family: "MedievalSharp",cursive;
 	padding: 10px;
 }
 
+
+.normalList
+{
+	list-style-type: "\21A3";
+}
 
 
 ul {
@@ -205,7 +220,6 @@ font-size:20;
 
 .description {
 	position: relative;
-	border: 1px solid black;
 }
 .description span {
 	visibility: hidden;
@@ -317,4 +331,17 @@ font-size:20;
 {
 	flex: 1; 
 
+}
+
+table, th, td
+{
+	border: 1px solid black;
+	border-collapse: collapse;
+	padding:2px;
+}
+
+.headerRow
+{
+	display: flex;
+	flex-direction: row;
 }
