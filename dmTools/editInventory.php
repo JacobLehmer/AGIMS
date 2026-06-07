@@ -90,6 +90,7 @@ foreach($currentInventory->items  as $item){
 	let templates = [];
 	let recursiveLinkedLootLists = [];
 	let lootList = {};
+	let lootListRepeat = 1;
 	
 	var currentInventoryRawString = '<?php echo json_encode($currentInventory); ?>';
 	var currentInventoryObject = JSON.parse(currentInventoryRawString );
@@ -281,50 +282,55 @@ foreach($currentInventory->items  as $item){
 		newInventory.capacity = lootList.capacity;
 		newInventory.items = [];
 		
-		for(const lootListItem of lootList.items)
-		{
-			if(lootListItem.hasOwnProperty('lootList')) continue;
-			if(lootListItem.hasOwnProperty('template'))
+		for(let i = 0;i< lootListRepeat;i++)
+		{		
+			console.log(i);
+			for(const lootListItem of lootList.items)
 			{
-				let chance = 100;
-				let generateAmount = 1;
-				if(lootListItem.hasOwnProperty('chance'))
+				if(lootListItem.hasOwnProperty('lootList')) continue;
+				if(lootListItem.hasOwnProperty('template'))
 				{
-					chance = lootListItem.chance;
-				}
-				if(lootListItem.hasOwnProperty('generateAmount'))
-				{
-					generateAmount = lootListItem.generateAmount;
-				}
-				let currentTemplate = getTemplate(lootListItem.template);
-				if(currentTemplate === null) continue;
-				let amountGenerated = 0;
-				for(let i =0;i< generateAmount;i++)
-				{
-					let roll = (Math.random())*100.0;
-					if(roll < chance)
+					let chance = 100;
+					let generateAmount = 1;
+					if(lootListItem.hasOwnProperty('chance'))
 					{
-						amountGenerated ++;
+						chance = lootListItem.chance;
 					}
-				}
-				if(amountGenerated ==0) continue;
-				else if(amountGenerated == 1)
-				{
-					addObjectToItems(newInventory.items,currentTemplate)
+					if(lootListItem.hasOwnProperty('generateAmount'))
+					{
+						generateAmount = lootListItem.generateAmount;
+					}
+					let currentTemplate = getTemplate(lootListItem.template);
+					if(currentTemplate === null) continue;
+					let amountGenerated = 0;
+					for(let i =0;i< generateAmount;i++)
+					{
+						let roll = (Math.random())*100.0;
+						if(roll < chance)
+						{
+							amountGenerated ++;
+						}
+					}
+					if(amountGenerated ==0) continue;
+					else if(amountGenerated == 1)
+					{
+						addObjectToItems(newInventory.items,currentTemplate)
+					}
+					else
+					{
+						let multiobject = {};
+						multiObject = structuredClone(currentTemplate);
+						multiObject.count = amountGenerated;
+						addObjectToItems(newInventory.items,multiObject);
+					}
 				}
 				else
 				{
-					let multiobject = {};
-					multiObject = structuredClone(currentTemplate);
-					multiObject.count = amountGenerated;
-					addObjectToItems(newInventory.items,multiObject);
+					addObjectToItems(newInventory.items,lootListItem)
 				}
 			}
-			else
-			{
-				addObjectToItems(newInventory.items,lootListItem)
-			}
 		}
+		lootListRepeat = 1;
 		addAllItemsToCurrent(newInventory);
 	}
 	
@@ -377,6 +383,7 @@ foreach($currentInventory->items  as $item){
 
 	function getAllTemplatesAddAllItems(lootListAddTo,lootListIn)
 	{
+		
 		for(const item of lootListIn.items)
 		{
 			if(item.hasOwnProperty('template'))
@@ -406,6 +413,7 @@ foreach($currentInventory->items  as $item){
 			}
 			
 		}
+		
 		if(checkRequests())
 		{
 			populateLootListEditInventory();
@@ -430,6 +438,7 @@ foreach($currentInventory->items  as $item){
 	function performLootListRequest(element)
 	{
 		let lootListName = element.parentElement.parentElement.getElementsByClassName('nameField')[0].value;
+		lootListRepeat = parseInt(element.parentElement.parentElement.getElementsByClassName('countField')[0].value);
 		
 		let ajaxRequest = new XMLHttpRequest();
 		ajaxRequest.open("POST","readLootListFile.php");

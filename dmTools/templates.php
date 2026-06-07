@@ -64,7 +64,9 @@
 	<li class='lootListRequestingSpan'><span class="removeClickable" onclick="deleteItem(this);" ></span><span class="listCaret objectName" onclick="toggleCaret(this);">REQUESTING LOOT LIST</span>
 		<ul >
 		<li class="standardBackground listItemContent"><span class="removeClickable" onclick="deleteItem(this);" ></span><input class="inputkey" type="text" value='lootList'></input><span class="spacer" ></span> 
-		<input class="inputvalue nameField" type="text" value='Change Name' onchange="updateSpanName(this)"></input>
+		<input class="inputvalue nameField" type="text" value='Change Name' onchange="updateSpanName(this)"></input></li>
+		<li class="standardBackground listItemContent"><span class="removeClickable" onclick="deleteItem(this);" ></span><input class="inputkey" type="text" value='count'></input><span class="spacer" ></span> 
+		<input class="inputvalue countField" type="text" value='1' ></input></li>
 		<li class="standardBackground"><button  onclick="performLootListRequest(this);"> Request Loot List</button></li>
 		</ul>
 	</li>

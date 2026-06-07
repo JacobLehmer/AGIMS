@@ -345,3 +345,22 @@ table, th, td
 	display: flex;
 	flex-direction: row;
 }
+
+.characterSheet tr
+{
+	
+	height:.5in;
+}
+
+.characterSheet td
+{
+	width:1in;
+	text-align:center;
+}
+
+.iframeScaling
+{
+  zoom: 0.75;
+  transform: scale(1);
+  transform-origin: 0 0;
+  }

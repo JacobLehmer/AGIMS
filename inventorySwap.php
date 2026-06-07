@@ -49,47 +49,6 @@ $startedInventory = json_decode(file_get_contents($_SESSION['defaultCampaignDire
 	<input type="submit" value="Back To Looting"/>
 </form>
 
-<h2 ><?php echo $_SESSION['currentCharacter']->name ?></h2>
-<ul id="leftInventory">
-<?php
-$leftWeight = 0;
-foreach($startedInventory->items  as $item){
-	
-	$count = 1;
-	if(property_exists($item,"count"))
-	{
-		$count = $item->count;
-	}
-	$leftWeight += $item->weight*$count;
-	?>
-	<li onclick="swapLeftToRight(this)" >
-		<ul class="itemListingHtml standardBackground someSpace">
-			<li class="standardBackground listItemContent someSpace"><span >Name: <span class='name'><?php echo $item->name ?></span></span></li>
-			<li class="standardBackground listItemContent someSpace"><span>Weight: <span class='weight'><?php echo $item->weight ?></span></span></li>
-			<li class="standardBackground listItemContent someSpace"><span >Description:</span><p class='description'><?php echo $item->description ?></p></li>
-			<?php 
-				if($count > 1)
-				{?>
-					<li class="standardBackground popup listItemContent someSpace"><span >Count: <span class="count"><?php echo $count ?></span></span>
-					<span class="popuptext">
-						<input type="number" class="countSelector" min="1" max="<?php echo $count ?>" value="0"></input>
-						<input type="submit" class="confirmationButton" onclick="confirmAmount(this)" value="Confirm"></input>
-						<input type="submit" onclick="cancelMultiTransfer(this)" value="Cancel"></input>
-					</span>
-					</li>
-					<?php
-				}
-			?>
-		</ul>
-	</li>
-	<?php
-}
-?>
-</ul>
-<h3 id="leftInventoryWeight"><?php echo $leftWeight." Of ".$startedInventory->capacity." Lbs" ?></h3>
-
-<br>
-<br>
 
 <h2><?php echo $inventoryDisplayName ?></h2>
 <ul id="rightInventory">
@@ -128,6 +87,48 @@ foreach($foundInventory->items  as $item){
 ?>
 </ul>
 <h3 id="rightInventoryWeight"><?php echo $rightWeight." Of ".$foundInventory->capacity." Lbs" ?></h3>
+
+<br>
+<br>
+
+<h2 ><?php echo $_SESSION['currentCharacter']->name ?></h2>
+<ul id="leftInventory">
+<?php
+$leftWeight = 0;
+foreach($startedInventory->items  as $item){
+	
+	$count = 1;
+	if(property_exists($item,"count"))
+	{
+		$count = $item->count;
+	}
+	$leftWeight += $item->weight*$count;
+	?>
+	<li onclick="swapLeftToRight(this)" >
+		<ul class="itemListingHtml standardBackground someSpace">
+			<li class="standardBackground listItemContent someSpace"><span >Name: <span class='name'><?php echo $item->name ?></span></span></li>
+			<li class="standardBackground listItemContent someSpace"><span>Weight: <span class='weight'><?php echo $item->weight ?></span></span></li>
+			<li class="standardBackground listItemContent someSpace"><span >Description:</span><p class='description'><?php echo $item->description ?></p></li>
+			<?php 
+				if($count > 1)
+				{?>
+					<li class="standardBackground popup listItemContent someSpace"><span >Count: <span class="count"><?php echo $count ?></span></span>
+					<span class="popuptext">
+						<input type="number" class="countSelector" min="1" max="<?php echo $count ?>" value="0"></input>
+						<input type="submit" class="confirmationButton" onclick="confirmAmount(this)" value="Confirm"></input>
+						<input type="submit" onclick="cancelMultiTransfer(this)" value="Cancel"></input>
+					</span>
+					</li>
+					<?php
+				}
+			?>
+		</ul>
+	</li>
+	<?php
+}
+?>
+</ul>
+<h3 id="leftInventoryWeight"><?php echo $leftWeight." Of ".$startedInventory->capacity." Lbs" ?></h3>
 
 <button onclick="submitInventoryList()">Confirm</button>
 

@@ -25,21 +25,27 @@ if(isset($_SESSION['currentCharacter']))
 }
 ?>
 
-
 <h1>MAGIC CALCULATOR</h2>
 <label for='effectSelect'>Effect</label>
-<select id='effectSelect' >
-	<option default value='wound'>Wound</option>
-	<option value='heal'>Heal</option>
-	<option value='animate'>Animate</option>
-	<option value='cast'>Cast Spell</option>
-	<option value='buff'>Buff</option>
-	<option value='timeTravel'>Time Travel</option>
-	<option value='transmute'>Transmute</option>
-	<option value='counterSpell'>Counter Spell</option>
-	<option value='telekinesis'>Telekinesis</option>
+<select id='effectSelect' onchange='updateFromEffectSelect()'>
+	<option default value='wound' data-whatCost=1>Wound</option>
+	<option value='heal' data-whatCost=1>Heal</option>
+	<option value='restore' data-whatCost=10>Restore</option>
+	<option value='ressurect' data-whatCost=50>Ressurect</option>
+	<option value='animate' data-whatCost=2>Animate</option>
+	<option value='modify' data-whatCost=2>Modify Prepared Spell</option>
+	<option value='buff' data-whatCost=5>Buff</option>
+	<option value='timeTravel' data-whatCost=1.21e9>Time Travel</option>
+	<option value='transmute' data-whatCost=2>Transmute</option>
+	<option value='nullifyMagic' data-whatCost=1>Nullify Magic</option>
+	<option value='telekinesis' data-whatCost=1>Telekinesis</option>
+	<option value='comprehend' data-whatCost=1>Comprehend</option>
+	<option value='charm' data-whatCost=5>Charm</option>
+	<option value='beserk' data-whatCost=10>Beserk</option>
+	<option value='grantSpeech' data-whatCost=5>Grant Speech</option>
 </select>
 <br>
+<p id='effectDescription'></p>
 <label for='targeting'>Independant Effect Locations</label>
 <input type='number' id='targeting' value='1'></input>
 <br>
@@ -73,7 +79,7 @@ if(isset($_SESSION['currentCharacter']))
 <input type='numeric' id='effectSizeSecondary'></input>
 </fieldset>
 <label for='apReduction'>Armor Piercing</label>
-<input type='numeric' id='apReduction' value=0></input>
+<input type='numeric' id='apReduction' value=0 min=0></input>
 <br>
 <label for='saveSelection'>Save</label>
 <select id='saveSelection'>
@@ -87,6 +93,7 @@ if(isset($_SESSION['currentCharacter']))
 <input type='numeric' id='armorSave' value=2></input>
 <br>
 <button onclick='calculateWhats()'>Calculate</button>
+<button onclick='resetCalculator()'>Reset Calculator</button>
 <div id='resultsGoHere'>
 </div>
 
@@ -106,27 +113,44 @@ if(isset($_SESSION['currentCharacter']))
 
 </body>
 <script>
+
 	let blastTable=[];
 
-	var effectWhatMapping =
-	{
-		'wound':1,
-		'heal':1,
-		'animate':2,
-		'cast':2,
-		'buff':5,
-		'timeTravel':1.21e9,
-		'transmute':15,
-		'counterSpell':1,
-		'telekinesis':1
-	}
-	
 	var saveModScalingTable =
 	{
 		'armor':1,
 		'body':2,
 		'mind':2,
 		'agility':2,
+	}
+	
+	var descriptionPack = 
+	{
+		'wound':"This spell will do direct damage. The exact nature of the damage is left up to the caster. Fire,Frost,Force, and a Magically Enhanced Rock will all be a wound.",
+		'heal':"This spell will heal wounds based on intensity. Some enemies may recieve the opposite effect. This does not heal status conditions",
+		'restore':"This spell will fix a single status condition per intensity, a missing limb is 5 status conditions",
+		'ressurect':"This spell will cleanly ressurect a dead sapient creature from it's corpse, intensity is days since death. If the dead creature does not wish to return to the living a husk will be created instead",
+		'animate':"This spell will allow the puppeting of an inanimate object. Some objects, like a rock, may not be able to move on their own. Some objects, like chests or doors, could fly open. When used on a corpse a skeleton is raised with limited programability.",
+		'modify':"This spell allows the modification of a prepared spell. A prepared spell is a locked in spell effect created from spell crafting. For instance if a spell was created for a direct damage firebolt then this effect can be used to have that spell target multiple enemies. The cost of this is the sum from these calculations and the cost of the original spell.",
+		'buff':"This spell allow the temporary increase in the base stats of the target.",
+		'timeTravel':"This spell allows travelling through time, every additonal thousand years forward or backwards costs and additional .01 Gigawhat",
+		'transmute': "This spell allows transforming one material into another, intensity is based on one hundredth of a unit of encumbrance.",
+		'nullifyMagic':"This spell prevents other spells and magical effects from being cast and/or having an effect. For instance a field of magical fire can be extingushed with a blast of nullifying energy",
+		'telekinesis':"This spell allows moving objects at range. Intensity represents the multiplicative product of how much encumbrance something is and the distance in inches it will be moved.",
+		'comprehend':"This spell allows the target to understand any spoken, written, signed, or any other form of intentional communication from a sapient being that was not previously understood.",
+		'charm':"This spell forces the target to be more amienable to the caster. The exact effect is dependant on the target's inital feelings towards the caster. For instance, a pressganged bandit is much easier to make non-violent towards you than a spite filled deamon. Similarly, it would be easier to convice a beggar to give the shirt off their back than convince a banker to sign over their wealth. Intensity affects the probability of sucess.",
+		'beserk':"This spell forces targets to become hostile to everything.",
+		'grantSpeech':"This spell bestows creative sapience onto an object or creature previously incapable of it. The effect may become permanent under certain circumstances. The caster will always understand the target, but others may not. "
+		}
+	
+	function updateFromEffectSelect()
+	{
+		effectDescription.innerHTML = descriptionPack[effectSelect.value];
+	}
+	
+	function resetCalculator()
+	{
+		location.reload();
 	}
 	
 	function blastCalculate()
@@ -171,14 +195,15 @@ if(isset($_SESSION['currentCharacter']))
 
 	function calculateWhats()
 	{
-		let effectBase = effectWhatMapping[effectSelect.value];
+		let effectBase = Math.abs(parseInt(effectSelect.selectedOptions[0].dataset.whatcost));
 		let EffectSizeScaling = getEffectSizeScaling();
 		let saveModScaling = saveModScalingTable[saveSelection.value];
-		let intensityScaling = effectSizeSelect.value == 'blast' ? 1 : intensity.value;
-		let independantEffectLocationsScaling = targeting.value;
-		let distanceScaling = Math.ceil(distance.value/6) + 1;
-		let durationScaling = duration.value;
-		let armorPenetration = parseInt(apReduction.value) + 1;
+		let intensityScaling = effectSizeSelect.value == 'blast' ? 1 : Math.abs(intensity.value);
+		let independantEffectLocationsScaling = Math.abs(targeting.value);
+		let distanceScaling = Math.abs( Math.ceil(distance.value/6) + 1);
+		let durationScaling = Math.abs(duration.value);
+		let armorPenetration = Math.abs(parseInt(apReduction.value));
+		armorPenetration += 1;
 		let armorDevalue= parseInt(armorSave.value);
 		armorDevalue = armorDevalue <= 1 ? armorDevalue = 0 : armorDevalue - 2;
 	
@@ -207,6 +232,8 @@ if(isset($_SESSION['currentCharacter']))
 			}
 		}
 	}
+
+	updateFromEffectSelect();
 
 </script>
 </html>
