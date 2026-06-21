@@ -36,7 +36,7 @@
 	<td></td>
 	<td>Creativity</td>
 	<td></td>
-</tr>
+</tr>9
 <tr>
 	<td>Ranged Attack</td>
 	<td></td>

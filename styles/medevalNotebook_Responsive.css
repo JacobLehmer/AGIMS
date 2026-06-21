@@ -172,6 +172,11 @@ font-size:20;
 	min-width:3px;
 }
 
+.traitsApocalypse
+{
+	background: rgba(0, 0, 0, 1);
+	color: red;
+}
 
 .traitsRanged
 {
@@ -364,3 +369,10 @@ table, th, td
   transform: scale(1);
   transform-origin: 0 0;
   }
+  
+  .requirementsPrinting
+  {
+	  color: #B03030;
+	  font-size: small;
+  }
+  

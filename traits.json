@@ -1,0 +1,1765 @@
+[
+	{
+		"TraitName": "End the world",
+		"Description": "You have the choice to end the world",
+		"Requirements": [
+			"Earthquake",
+			"Shatter the Sky",
+			"Witness the Unknowable",
+			"Bend to my Will",
+			"Perfect Being",
+			"Fabric of Reality"
+		],
+		"category": "Apocalypse",
+		"subcategory": "",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Improve Ranged Attack",
+		"Description": "Add one to Ranged Attack on character sheet.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "More Improve Ranged Attack",
+		"Description": "Add one to Ranged Attack on character sheet.",
+		"Requirements": [
+			"Improve Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Attack in melee",
+		"Description": "Can perform ranged attacks while in melee.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Disengage",
+		"Description": "Free disengage attack while in melee.",
+		"Requirements": [
+			"Attack in melee"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Ignore Cover",
+		"Description": "Ignore one layer of cover.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Negate Cover",
+		"Description": "Ignore an additional layer of cover.",
+		"Requirements": [
+			"Ignore Cover",
+			"4 Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Chastise Cover",
+		"Description": "Ignore one more additional layer of cover.",
+		"Requirements": [
+			"Negate Cover",
+			"5 Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Violent Intution",
+		"Description": "Able to target non-visible units, giving them 4 layers of cover",
+		"Requirements": [
+			"Chastise Cover",
+			"6 Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Extra ranged attack",
+		"Description": "Gain Extra Ranged Attack.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Second Extra ranged attack",
+		"Description": "Gain Another Ranged Attack.",
+		"Requirements": [
+			"Extra ranged attack",
+			"4 Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Third Extra ranged attack",
+		"Description": "Gain Yet Another Ranged Attack.",
+		"Requirements": [
+			"Second Extra ranged attack",
+			"5 Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Mow them down",
+		"Description": "Ranged attacks no limited by range, ignoring all cover.",
+		"Requirements": [
+			"Third Extra ranged attack",
+			"6 Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Increased Damage",
+		"Description": "1 extra damage on ranged attacks",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Weakpoints",
+		"Description": "1 Extra Damage on ranged attacks and 1 Extra Ap",
+		"Requirements": [
+			"Increased Damage",
+			"4 Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Staggering Draw",
+		"Description": "2 Extra Damage and 2 Extra AP on ranged attacks",
+		"Requirements": [
+			"Weakpoints",
+			"5 Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Incredible Ammunition",
+		"Description": "5 Extra Damage and 5 Extra AP on ranged attacks",
+		"Requirements": [
+			"Staggering Draw",
+			"6 Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Bullseye",
+		"Description": "Can reroll action attack and extra attacks.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Hit the apple",
+		"Description": "Can reroll action attack and extra attacks again.",
+		"Requirements": [
+			"Bullseye",
+			"4 Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Split the card",
+		"Description": "Can reroll action attack and extra attacks a third time.",
+		"Requirements": [
+			"Hit the apple",
+			"5 Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Aiming is unecessary",
+		"Description": "Ranged attacks do not miss.",
+		"Requirements": [
+			"Split the card",
+			"6 Ranged Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Blot out the sun",
+		"Description": "Gain a special ranged attack, Blot out the Sun, Gain a free ranged attack against all models in a 6 inch radius from a point you choose up to 24 inches away from you. ",
+		"Requirements": [
+			"Violent Intuition",
+			"Mow them Down",
+			"Incredible Ammunition",
+			"Aiming is unecessary"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "The only shot that mattered",
+		"Description": "Instantly kill a target that has less than 50 wounds, no save allowed",
+		"Requirements": [
+			"Blot out the sun"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Roofs will not save you",
+		"Description": "Blot out the sun destroys any terrain hit",
+		"Requirements": [
+			"The only shot that mattered"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Shatter the Sky",
+		"Description": "Can target a nearby celestial body, causing pieces to fall",
+		"Requirements": [
+			"Roofs will not save you"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Ranged"
+	},
+	{
+		"TraitName": "Reroll Attacks",
+		"Description": "Can reroll action and extra attacks.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Seriously Reroll Attacks",
+		"Description": "Can reroll action and extra attacks again",
+		"Requirements": [
+			"Reroll Attacks",
+			"4 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Stupendiously Reroll Attacks",
+		"Description": "Can reroll action and extra attacks a third time",
+		"Requirements": [
+			"Seriously Reroll Attacks",
+			"5 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Perfectly reliable accuracy",
+		"Description": "Melee attacks do not miss",
+		"Requirements": [
+			"Stupendiously Reroll Attacks",
+			"6 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "+1 to AP",
+		"Description": "+1 AP to all melee attacks.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "More +2 to AP",
+		"Description": " Additional +2 AP to all melee attacks.",
+		"Requirements": [
+			"+1 to AP",
+			"4 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Even more +4 to AP",
+		"Description": "Even more additional +4 AP to all melee attacks.",
+		"Requirements": [
+			"More +2 to AP",
+			"5 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Devestating Charge",
+		"Description": "A charge attack provides an additional 8 AP and 4 damage.",
+		"Requirements": [
+			"Even more +4 to AP",
+			"6 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Improve Melee Attack",
+		"Description": "Add one to melee attack on character sheet.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "More Improve Melee Attack",
+		"Description": "Add one to melee attack on character sheet.",
+		"Requirements": [
+			"Improve Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "+1 Damage",
+		"Description": "One additional damage to all melee attacks.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "More Damage",
+		"Description": "Two more additional damage to all melee attacks.",
+		"Requirements": [
+			"+1 Damage",
+			"4 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Incredible Damage",
+		"Description": "Four more additional damage to all melee attacks.",
+		"Requirements": [
+			"More Damage",
+			"5 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Cataclysmic Cleave",
+		"Description": "Cleave Does 8 additional damage, 4 additional ap and knocks all enemies affected 4 inches.",
+		"Requirements": [
+			"Incredible Damage",
+			"6 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Merciless Juggernaut",
+		"Description": "Move through enemy models, moving through causes anything with a 1 inch base to be knocked back 6 inches, 2 inch base to be knocked back 3 inches, 4 inch base knocked back 1 inch, and anything larger to be knocked prone, triggers flurry of blows.",
+		"Requirements": [
+			"Devestating Charge",
+			"Cataclysmic Cleave",
+			"Perfectly Reliable Accuracy",
+			"Flurry Of Blows"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Execution",
+		"Description": "Gain a new special melee attack, Execution, 20 additional damage, 20 additional ap, attack through a model and end up on the other side. ",
+		"Requirements": [
+			"Merciless Juggernaut"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Living Engine of Destruction",
+		"Description": "Walk through terrain, destroying it in the process if so desired.",
+		"Requirements": [
+			"Execution"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Earthquake",
+		"Description": "Drive your weapon into the very earth, causing an earthquake and fissure to open.",
+		"Requirements": [
+			"Living Engine of Destruction"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "+2\" to Charge",
+		"Description": "+2\" to making a charge attack.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Greater Charge",
+		"Description": "additonal 4\" to making a charge attack.",
+		"Requirements": [
+			"+2\" to Charge",
+			"4 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Greatest Charge",
+		"Description": "additional 8\" to making a charge attack.",
+		"Requirements": [
+			"Greater Charge",
+			"5 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Delerious Disengage",
+		"Description": "Disengage has ap, and knocks everything in engagement back 4 inches and you can move back 8",
+		"Requirements": [
+			"Greatest Charge",
+			"6 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Extra melee Attack",
+		"Description": "Gain Extra Melee attack.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Second Extra melee Attack",
+		"Description": " Gain Another Extra Melee attack.",
+		"Requirements": [
+			"Extra melee Attack",
+			"4 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Third Extra melee Attack",
+		"Description": " Gain Yet Another Extra Melee attack.",
+		"Requirements": [
+			"Second Extra melee Attack",
+			"5 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Flurry of Blows",
+		"Description": " Make a free standing attack against anything in your engagment zone at the start of your turn, end of your turn, start and end of any enemy unit's turn if they are in your engagement zone.",
+		"Requirements": [
+			"Third Extra melee Attack",
+			"6 Melee Attack"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Block +2 Armor",
+		"Description": "Block instead of actioning for +2 armor until your next turn.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Additonal +4 Armor",
+		"Description": "Block gives an additional +4 armor until your next turn.",
+		"Requirements": [
+			"Block +2 Armor"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Melee"
+	},
+	{
+		"TraitName": "Improve Agility",
+		"Description": "Add one to Agility on character sheet",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Speed"
+	},
+	{
+		"TraitName": "More Improve Agility",
+		"Description": "Add one to Agility on character sheet",
+		"Requirements": [
+			"Improve Agility"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Speed"
+	},
+	{
+		"TraitName": "+2\" movement",
+		"Description": "Always have +2\" of movement",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Speed"
+	},
+	{
+		"TraitName": "Fantastic speed",
+		"Description": "have an Additional +4\" of movement",
+		"Requirements": [
+			"+2\" movement",
+			"4 Agility"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Speed"
+	},
+	{
+		"TraitName": "Impossible speed",
+		"Description": "have an Additional +8\" of movement",
+		"Requirements": [
+			"Fantastic speed",
+			"5 Agility"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Speed"
+	},
+	{
+		"TraitName": "Incorporeal Movement",
+		"Description": "Able to move through terrain, does not trigger any engagement zone effects",
+		"Requirements": [
+			"Impossible speed",
+			"6 Agility"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Speed"
+	},
+	{
+		"TraitName": "Dash",
+		"Description": "Run Instead of actioning for double movement this turn",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Speed"
+	},
+	{
+		"TraitName": "Impossible Dash",
+		"Description": "Dash gives quadruple movement instead of double",
+		"Requirements": [
+			"Dash",
+			"5 Agility"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Speed"
+	},
+	{
+		"TraitName": "Improve Magic",
+		"Description": "Add one to magic on character sheed",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Improve Magic Again",
+		"Description": "Add one to magic on character sheed",
+		"Requirements": [
+			"Improve Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Almost Double What",
+		"Description": "Whats is increased by one and a half",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Triple What",
+		"Description": "Triple Number of whats again",
+		"Requirements": [
+			"Almost Double What",
+			"4 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Five times the whats",
+		"Description": "Five times the current number of whats",
+		"Requirements": [
+			"Triple What",
+			"5 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Whats from the what",
+		"Description": "Always start combat with full whats, gain 100 whats at the start of your turn only in combat",
+		"Requirements": [
+			"Five times the whats",
+			"6 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Destruction",
+		"Description": "What cost of wound halved",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Obliteration",
+		"Description": "For wound effects a point effect is always a blast of 2 inches at no cost. Blast effects are always 2 inches larger for free.",
+		"Requirements": [
+			"Destruction",
+			"4 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Desolation",
+		"Description": "For wound effects a point effect is an additional 4 inches at no cost. Blast effects are an additional 4 inches larger for free. ",
+		"Requirements": [
+			"Obliteration",
+			"5 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Annihilation",
+		"Description": "For wound effects there is 4 additional effect locations for free.",
+		"Requirements": [
+			"Desolation",
+			"6 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Armor Affinity",
+		"Description": "One less armor save for purposes of what calculation",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Second Skin",
+		"Description": "Armor does not reduce magic at all",
+		"Requirements": [
+			"Armor Affinity",
+			"5 Body"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Teleport",
+		"Description": "What cost of teleport halved",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Long Range Teleport",
+		"Description": "What cost of teleport is divided by 10 ",
+		"Requirements": [
+			"Teleport",
+			"4 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Cross Country Teleport",
+		"Description": "What cost of teleport divided by 1000",
+		"Requirements": [
+			"Long Range Teleport",
+			"5 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Inter Continental Ballistic Teleport",
+		"Description": "What cost of teleport divided by 5000",
+		"Requirements": [
+			"Cross Country Teleport",
+			"6 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Animate Dead",
+		"Description": "What cost of animate quartered when used on corpse",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "See through their eyes, Hear through their ears",
+		"Description": "Can see what animated corpses see, can hear what animated corpses hear",
+		"Requirements": [
+			"Animate Dead",
+			"4 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Cruel vestige of life",
+		"Description": "Able to bestow an amount of thinking to animated corpses",
+		"Requirements": [
+			"See through their eyes, Hear through their ears",
+			"5 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Undead Legions",
+		"Description": "Able to lend magical power to animated corpses and animated corpses can lead armies and have complex agendas",
+		"Requirements": [
+			"Cruel vestige of life",
+			"6 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Summon",
+		"Description": "What cost of summoning halved",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Sustained Allies",
+		"Description": "Every duration is 5 times longer",
+		"Requirements": [
+			"Summon",
+			"4 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Ally of Deamons",
+		"Description": "An intensity of 20 will summon a powerful creature, if available",
+		"Requirements": [
+			"Sustained Allies",
+			"5 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Friends Forever",
+		"Description": "Summons are permanent until killed",
+		"Requirements": [
+			"Ally of Deamons",
+			"6 Magic"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "See through time",
+		"Description": "Time travel costs 100 Whats to activate and 1 what per hour travelled",
+		"Requirements": [
+			"Whats from the what",
+			"Inter Continental Ballistic Teleport",
+			"Undead Legions or Freinds Forever",
+			"Annihilation"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "We go together",
+		"Description": "Time travel can affect up to 20 willing targets for free",
+		"Requirements": [
+			"See through time"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Gateways to imagination",
+		"Description": "Teleport works to and from other dimensions, even those never witnessed",
+		"Requirements": [
+			"We go together"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Witness the unknowable",
+		"Description": "Questions can be asked, and answers will be given",
+		"Requirements": [
+			"Gateways to imagination"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+	},
+	{
+		"TraitName": "Improve Body",
+		"Description": "Add one to Body on character sheet",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Improve Body More",
+		"Description": "Add one to Body on character sheet",
+		"Requirements": [
+			"Improve Body"
+		],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Legendary Constitution",
+		"Description": "Additional 32 Wounds",
+		"Requirements": [
+			"Magnanamous",
+			"Indestructible",
+			"Simply Massive",
+			"Incorporeal Movement"
+		],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Invulnerable",
+		"Description": "Have +16 Armor",
+		"Requirements": [
+			"Legendary Constitution"
+		],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Unmovable",
+		"Description": "Completely unaffected by any movemnet effects.",
+		"Requirements": [
+			"Invulnerable"
+		],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Perfect Being",
+		"Description": "Automatically heal 25 wounds at the start of your turn. No damage can kill you unless on one wound. ",
+		"Requirements": [
+			"Unmovable"
+		],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Stocky",
+		"Description": "Two more wounds",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Healthy",
+		"Description": "Four more wounds",
+		"Requirements": [
+			"Stocky",
+			"4 Body"
+		],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Robust",
+		"Description": "Eight more wounds",
+		"Requirements": [
+			"Healthy",
+			"5 Body"
+		],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Magnanamous",
+		"Description": "Sixteen more wounds",
+		"Requirements": [
+			"Robust",
+			"6 Body"
+		],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Agility Save",
+		"Description": "Make an agility save instead of an armor save",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Incredibly Nimble",
+		"Description": "Agility saves can be rerolled 3 times",
+		"Requirements": [
+			"Agility Save"
+		],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "+1 to Armor",
+		"Description": "Always have +1 Additional Armor",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Tough",
+		"Description": "Have +2 Additional Armor",
+		"Requirements": [
+			"+1 to Armor",
+			"4 Body"
+		],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Armored",
+		"Description": "Have +4 Additional Armor",
+		"Requirements": [
+			"Tough",
+			"5 Body"
+		],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Indestructible",
+		"Description": "Have +8 Additional Armor",
+		"Requirements": [
+			"Armored",
+			"6 Body"
+		],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Reroll Saves",
+		"Description": "Reroll 1 save per round",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Defense",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Improve Mind",
+		"Description": "Add one to Mind on character sheet",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Improve Mind More",
+		"Description": "Add one to Mind on character sheet",
+		"Requirements": [
+			"Improve Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "And the world loves me",
+		"Description": "Non violent, to you, sapient creatures will always take up arms and follow you to the end",
+		"Requirements": [
+			"Together we stand",
+			"Incredible Barrier",
+			"Blank Their Minds",
+			"You have no power here"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "But the world hates itself",
+		"Description": "Violent, to you, enemys must pass a mind save or go beserk when trait holder is visible",
+		"Requirements": [
+			"And the world loves me"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Material concerns",
+		"Description": "Transmute spell effect costs divided by 1000",
+		"Requirements": [
+			"But the world hates itself"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Bend to my will",
+		"Description": "Telekinesis is free, and affects any piece of terrain",
+		"Requirements": [
+			"Material concerns"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Heal",
+		"Description": "What cost of heal and restore effect halved",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Medical"
+	},
+	{
+		"TraitName": "Ressurection",
+		"Description": "What cost of heal and restore effect halved again, ressurect effect cost halved",
+		"Requirements": [
+			"Heal",
+			"4 Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Medical"
+	},
+	{
+		"TraitName": "Recall",
+		"Description": "Ressurect no longer requires a corpse, the memory of a lost sapient being is all that is required",
+		"Requirements": [
+			"Ressurection",
+			"5 Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Medical"
+	},
+	{
+		"TraitName": "Together we stand",
+		"Description": "Friendly models within 6 inches of the caster share a single health pool, comprised of the sum of all individuals times the number of models. No one falls until pool reaches zero",
+		"Requirements": [
+			"Recall",
+			"6 Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Medical"
+	},
+	{
+		"TraitName": "Wide Area",
+		"Description": "For purposes of determining cover, your model's base is 3 times as wide",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Blocking"
+	},
+	{
+		"TraitName": "Engaugment",
+		"Description": "For purposes of determining engagement, your model's base is 3 times as wide",
+		"Requirements": [
+			"Wide Area",
+			"4 Body"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Blocking"
+	},
+	{
+		"TraitName": "Reactions",
+		"Description": "Instead of one reaction per turn, you have 6",
+		"Requirements": [
+			"Engaugment",
+			"5 Body"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Blocking"
+	},
+	{
+		"TraitName": "Simply massive",
+		"Description": "For purposes of determining cover or engagement, your model's base is 6 times as wide",
+		"Requirements": [
+			"Reactions",
+			"6 Body"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Blocking"
+	},
+	{
+		"TraitName": "Double Cover",
+		"Description": "Instead of one layer of cover, your model is two",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Blocking"
+	},
+	{
+		"TraitName": "Magical Shield",
+		"Description": "What cost of magical shield is halved",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Blocking"
+	},
+	{
+		"TraitName": "Semi opaque",
+		"Description": "Only friendly models can see through magical shield",
+		"Requirements": [
+			"Magical Shield",
+			"4 Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Blocking"
+	},
+	{
+		"TraitName": "Unnoticed",
+		"Description": "Magical shield is invisible and selectively makes things invisible on one side",
+		"Requirements": [
+			"Semi opaque",
+			"5 Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Blocking"
+	},
+	{
+		"TraitName": "Incredible Barrier",
+		"Description": "Magical Shield cannot be passed through by enemy models and is immune to instant terrain destruction effects",
+		"Requirements": [
+			"Unnoticed",
+			"6 Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Blocking"
+	},
+	{
+		"TraitName": "Damage on move past",
+		"Description": "Gain a free melee attack on any model moving through, or into, your engagement zone.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "Slow the enemy",
+		"Description": "Half all movement past your model, when an enemy moves through your engagement zone.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "HALT",
+		"Description": "End movement past your model, when an enemy moves through your engagement zone.",
+		"Requirements": [
+			"Slow the enemy"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "Counter Spell",
+		"Description": "Spells using nullify magic effect can be cast as a reaction, and are not affected by armor",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "Antimagical",
+		"Description": "What cost of nullify magic quartered",
+		"Requirements": [
+			"Counter Spell",
+			"4 Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "Begone Foul Creature",
+		"Description": "Nullify magic forces mind saves on summoned and animated creatures at 4ap, banishing them on failure",
+		"Requirements": [
+			"Antimagical",
+			"5 Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "Blank Their Minds",
+		"Description": " Nullify magic forces mind save on any and all chosen targets over 25 whats, at 6ap. Paralyzing the target on failure",
+		"Requirements": [
+			"Begone Foul Creature",
+			"6 Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "Reactive Charge",
+		"Description": "Gain a reactive charge attack if an enemy finishes it's move within 4 inches of your model.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "Magical Target",
+		"Description": "What cost of magical targed halved",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "+2 Armor",
+		"Description": "+2 to armor save when Magical target is cast",
+		"Requirements": [
+			"Magical Target",
+			"4 Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "Incredible Durability",
+		"Description": "When magical target is cast, you will always have one wound remaining at the start of your turn",
+		"Requirements": [
+			"+2 Armor",
+			"5 Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "You have no power here",
+		"Description": "When magical target is cast, you gain a free ranged attack at any range, or a free teleport and free melee standing attack at any range against anything that wounds you.",
+		"Requirements": [
+			"Incredible Durability",
+			"6 Mind"
+		],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "Always in Front",
+		"Description": "For the purposes of determining cover, your model is always in front of friendly models.",
+		"Requirements": [],
+		"category": "Combat",
+		"subcategory": "Support",
+		"subsubcategory": "Intercession"
+	},
+	{
+		"TraitName": "Economic Incentives",
+		"Description": "Any currency is useful currency. People will always take a bribe.",
+		"Requirements": [
+			"Quadruple Production",
+			"Lets not go that way",
+			"Cant lie to me"
+		],
+		"category": "Non Combat",
+		"subcategory": "",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Incredible Lineage",
+		"Description": "Wherever, whenever, and however, you have a claim to the throne, can be put on the official ballot, and have a dry place to stay for free.",
+		"Requirements": [
+			"Economic Incentives"
+		],
+		"category": "Non Combat",
+		"subcategory": "",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Men oxen and goats",
+		"Description": "Pack animals will no longer be endangered when left unprotected. And pack animals do not consume nutrition.",
+		"Requirements": [
+			"Incredible Lineage"
+		],
+		"category": "Non Combat",
+		"subcategory": "",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Fabric of Reality",
+		"Description": "You see the strings that control the system, careful hemming can have glorious outcomes.",
+		"Requirements": [
+			"Men oxen and goats"
+		],
+		"category": "Non Combat",
+		"subcategory": "",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Improve Creativity",
+		"Description": "Add one to Creativity on character sheet",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Creativity",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Improve Creativity More",
+		"Description": "Add one to Creativity on character sheet",
+		"Requirements": [
+			"Improve Creativity"
+		],
+		"category": "Non Combat",
+		"subcategory": "Creativity",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Half Time",
+		"Description": "Moving fast, can now complete things twice as quickly",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Creativity",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Half Material",
+		"Description": "You can make soft things, like armor, blankets, clothes, bags, soft furniture, thatching(etc)",
+		"Requirements": [
+			"Half Time",
+			"4 Creativity"
+		],
+		"category": "Non Combat",
+		"subcategory": "Creativity",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Incredible Quality",
+		"Description": "You can make soft things, like armor, blankets, clothes, bags, soft furniture, thatching(etc)",
+		"Requirements": [
+			"Half Material",
+			"5 Creativity"
+		],
+		"category": "Non Combat",
+		"subcategory": "Creativity",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Quadruple Production",
+		"Description": "You can make soft things, like armor, blankets, clothes, bags, soft furniture, thatching(etc)",
+		"Requirements": [
+			"Incredible Quality",
+			"6 Creativity"
+		],
+		"category": "Non Combat",
+		"subcategory": "Creativity",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Softgoods",
+		"Description": "You can make soft things, like armor, blankets, clothes, bags, soft furniture, thatching(etc)",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Creativity",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Hardgoods",
+		"Description": "You can make hard things like weapons, hard furniture, stonecutting (etc)",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Creativity",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Consumables",
+		"Description": "You can make things to be consumed like arrows, bombs, potions, food (etc)",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Creativity",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Spellcrafting",
+		"Description": "You can make all kinds of spells",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Creativity",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Enchanting",
+		"Description": "You can give mundane items magical effects",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Creativity",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Strong Back",
+		"Description": "+50% carry weight",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Logistics",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Quick Sleeper",
+		"Description": "Long rests take half the time",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Logistics",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Light Sleeper",
+		"Description": "You cannot be snuck up on in the night",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Logistics",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Improved Foraging",
+		"Description": "Double Foraging Yields",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Logistics",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Improve Problem Solving",
+		"Description": "Add one to Problem Solving on character sheet",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Problem Solving",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Improve Problem Solving More",
+		"Description": "Add one to Problem Solving on character sheet",
+		"Requirements": [
+			"Improve Problem Solving"
+		],
+		"category": "Non Combat",
+		"subcategory": "Problem Solving",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Eureka",
+		"Description": "Free Hint During Puzzles",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Problem Solving",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Hidden Compartment",
+		"Description": "Extra Reward from Puzzles and Reward Areas",
+		"Requirements": [
+			"Eureka",
+			"4 Problem Solving"
+		],
+		"category": "Non Combat",
+		"subcategory": "Problem Solving",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "I see what is happening",
+		"Description": "2 More Free Hints",
+		"Requirements": [
+			"Hidden Compartment",
+			"5 Problem Solving"
+		],
+		"category": "Non Combat",
+		"subcategory": "Problem Solving",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Lets not go that way",
+		"Description": "Can identify traps from a distance, and automatically",
+		"Requirements": [
+			"I see what is happening",
+			"6 Problem Solving"
+		],
+		"category": "Non Combat",
+		"subcategory": "Problem Solving",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Lock Picking",
+		"Description": "You can pick locks.",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Problem Solving",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "History",
+		"Description": "You certainly know alot about the context of whatever is going on.",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Problem Solving",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Machinery",
+		"Description": "You can figure out contraptions, and get a bonus for checking for traps, able to disarm traps.",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Problem Solving",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Paperwork",
+		"Description": "You can figure out paperwork really well, and forge documents and signatures",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Problem Solving",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Improve Society",
+		"Description": "Add one to Society on character sheet",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Society",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Improve Society More",
+		"Description": "Add one to Society on character sheet",
+		"Requirements": [
+			"Improve Society"
+		],
+		"category": "Non Combat",
+		"subcategory": "Society",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Motivating presents",
+		"Description": "Can tell what someone wants",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Society",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Master Negotiator",
+		"Description": "Favorable Negotiations",
+		"Requirements": [
+			"Motivating presents",
+			"4 Problem Solving"
+		],
+		"category": "Non Combat",
+		"subcategory": "Society",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "You have more, dont you",
+		"Description": "Better Quest Rewards",
+		"Requirements": [
+			"Master Negotiator",
+			"5 Problem Solving"
+		],
+		"category": "Non Combat",
+		"subcategory": "Society",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Cant lie to me",
+		"Description": "Can tell when someone is lying",
+		"Requirements": [
+			"You have more, dont you",
+			"6 Problem Solving"
+		],
+		"category": "Non Combat",
+		"subcategory": "Society",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Intimidation",
+		"Description": "You are very good at getting someone to fear you.",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Society",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Charm",
+		"Description": "You are very good at getting someone to like you.",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Society",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Deception",
+		"Description": "You are very good at lying to people.",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Society",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Pick Pocketing",
+		"Description": "You can pick pocket people",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Society",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Animal Handling",
+		"Description": "You are very good at getting animals to like you",
+		"Requirements": [],
+		"category": "Non Combat",
+		"subcategory": "Society",
+		"subsubcategory": ""
+	},
+	{
+		"TraitName": "Animal Speaking",
+		"Description": "Can always meaningfully communicate with non-hostile animals",
+		"Requirements": [
+			"Animal Handling"
+		],
+		"category": "Non Combat",
+		"subcategory": "Society",
+		"subsubcategory": ""
+	}
+]

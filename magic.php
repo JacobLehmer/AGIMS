@@ -31,7 +31,7 @@ if(isset($_SESSION['currentCharacter']))
 	<option default value='wound' data-whatCost=1>Wound</option>
 	<option value='heal' data-whatCost=1>Heal</option>
 	<option value='restore' data-whatCost=10>Restore</option>
-	<option value='ressurect' data-whatCost=50>Ressurect</option>
+	<option value='ressurect' data-whatCost=100>Ressurect</option>
 	<option value='animate' data-whatCost=2>Animate</option>
 	<option value='modify' data-whatCost=2>Modify Prepared Spell</option>
 	<option value='buff' data-whatCost=5>Buff</option>
@@ -43,6 +43,10 @@ if(isset($_SESSION['currentCharacter']))
 	<option value='charm' data-whatCost=5>Charm</option>
 	<option value='beserk' data-whatCost=10>Beserk</option>
 	<option value='grantSpeech' data-whatCost=5>Grant Speech</option>
+	<option value='magicalTarget' data-whatCost=1>Magical Target</option>
+	<option value='magicalShield' data-whatCost=1>Magical Shield</option>
+	<option value='teleport' data-whatCost=100>Teleport</option>
+	<option value='summon' data-whatCost=10>Summon</option>
 </select>
 <br>
 <p id='effectDescription'></p>
@@ -135,12 +139,16 @@ if(isset($_SESSION['currentCharacter']))
 		'buff':"This spell allow the temporary increase in the base stats of the target.",
 		'timeTravel':"This spell allows travelling through time, every additonal thousand years forward or backwards costs and additional .01 Gigawhat",
 		'transmute': "This spell allows transforming one material into another, intensity is based on one hundredth of a unit of encumbrance.",
-		'nullifyMagic':"This spell prevents other spells and magical effects from being cast and/or having an effect. For instance a field of magical fire can be extingushed with a blast of nullifying energy",
+		'nullifyMagic':"This spell prevents other spells and magical effects from being cast and/or having an effect. For instance a field of magical fire can be extingushed with a blast of nullifying energy. Intensity of nullify magic is subtracted from intensity of spell being nullified.",
 		'telekinesis':"This spell allows moving objects at range. Intensity represents the multiplicative product of how much encumbrance something is and the distance in inches it will be moved.",
 		'comprehend':"This spell allows the target to understand any spoken, written, signed, or any other form of intentional communication from a sapient being that was not previously understood.",
 		'charm':"This spell forces the target to be more amienable to the caster. The exact effect is dependant on the target's inital feelings towards the caster. For instance, a pressganged bandit is much easier to make non-violent towards you than a spite filled deamon. Similarly, it would be easier to convice a beggar to give the shirt off their back than convince a banker to sign over their wealth. Intensity affects the probability of sucess.",
 		'beserk':"This spell forces targets to become hostile to everything.",
-		'grantSpeech':"This spell bestows creative sapience onto an object or creature previously incapable of it. The effect may become permanent under certain circumstances. The caster will always understand the target, but others may not. "
+		'grantSpeech':"This spell bestows creative sapience onto an object or creature previously incapable of it. The effect may become permanent under certain circumstances. The caster will always understand the target, but others may not. ",
+		'magicalTarget':"Causes intensity temporary hitpoits to the caster, all range attacks in the spell effect must target the caster, even if moving through the effect",
+		'magicalShield':"Creates a 6 inch tall piece of semi-transparent magical terrain, of intensity wounds, this terrain can be moved through and provides 1 level of cover",
+		'teleport':"Teleports willing creatures within the spell effect an intensity*10inch distance of the casters choosing",
+		'summon':"Summons intensity wounds of friendly models"
 		}
 	
 	function updateFromEffectSelect()
