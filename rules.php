@@ -174,6 +174,14 @@ This is the <a href="characterSheetPrintable.php">Character Sheet</a> The link p
 	<p>If rolling for stats is not desired then a standard array of 4,3,2 may be used for each of the columns.</p>
 <h1>Creativity, the passage of time, and material usage</h1>
 	<p>Time is as much a resource as currency. When creating an item the item created should be a negotiation between the GM and the player using time, and materials. The roll should not be a simple pass fail.</p>
+	
+<h1>Status Conditions</h1>
+<ul>
+	<li>Envenomed: At the start of your turn, you can take a body save. A sucess prevents the advancement of the stated effect</li>
+	<li>Moving Towards Paralysis: When the effect advances, reduce all stats by 1. When any single stat reaches 0 paralyzed condition applies</li>
+	<li>Paralyzed: Can only make body and mind saves</li>
+</ul>
+
 <h1>Terrain</h1>
 <p>Terrain is vitally important to this game, terrain is what sets the battlefield and allows for interesting situations. Terrain can be a great many things, such as walls, buildings, trees, water etc.</p>
 <h2>Scale</h2>

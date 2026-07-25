@@ -119,6 +119,8 @@ function addBlankLootList(element)
 {
 	let lootList = document.importNode(lootListTemplate.content,true);
 	populateInventory(structuredClone(rawInventory),lootList.firstChild.nextSibling.firstChild.nextSibling.nextSibling);
+	//The below line kinda feels like a hack, I am not too pleased. Awe well dont have time to redo everything
+	lootList.querySelector('.addTemplateJsonObjectTemplate').parentElement.removeChild(lootList.querySelector('.addTemplateJsonObjectTemplate'));
 	let parentList = element.parentElement.parentElement;
 	parentList.removeChild(element.parentElement);
 	parentList.append(lootList);
@@ -197,7 +199,7 @@ function refreshJavascriptObject(element)
 		let jsonObj = {}; 
 		for(const containerProperty of listContainerProperties)
 		{
-			if(containerProperty.getElementsByClassName("lootListItem").length != 0)
+			if(containerProperty.querySelector('.objectName') !== null)//   containerProperty.getElementsByClassName("lootListItem").length != 0 )
 			{
 				let itemArray = [];
 				let itemProperties = containerProperty.getElementsByClassName("lootListItem");

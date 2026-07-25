@@ -26,6 +26,20 @@
 	</li>
 </template>
 
+<template id="generalCollapsableParent">
+	<li><span class="listCaret objectName" onclick="toggleCaret(this);">Change Name</span>
+		<ul class="nestedList contentArea">
+		</ul>
+	</li>
+</template>
+
+<template id="generalCollapsableChild">
+	<li><span class="listCaret objectName" onclick="toggleCaret(this);">Change Name</span>
+		<div class="nestedList contentArea">
+		</div>
+	</li>
+</template>
+
 <template id="blankJsonObjectItem">
 	<li><span class="removeClickable" onclick="deleteItem(this);" ></span><span class="listCaret objectName" onclick="toggleCaret(this);">Change Name</span>
 		<ul class="nestedList lootListItem">
@@ -94,7 +108,7 @@
 <template id="newArrayListing">
 	<li class="lootListItemContainer listContainerProperty"><span class="listCaret objectName" onclick="toggleCaret(this);">items</span>
 		<ul class="nestedList">
-			<button  onclick="addTemplateJsonObjectTemplate(this);"> Add Template Item</button>
+			<button class="addTemplateJsonObjectTemplate" onclick="addTemplateJsonObjectTemplate(this);"> Add Template Item</button>
 		</ul>
 	</li>
 </template>
@@ -154,6 +168,7 @@ function performTemplateRequest(element)
 
 function updateSpanName(element)
 {
+	console.log("asdsad");
 	var spanName = element.parentElement.parentElement.parentElement.getElementsByClassName('objectName')[0];
 	spanName.textContent = element.value;
 }
@@ -242,17 +257,23 @@ function refresh()
 	window.location.reload();
 }
 
-
 function populateInventory(inventory,htmlElement)
 {
 	for(property in inventory)
 	{
 		if(!Array.isArray(inventory[property]))
 		{
+			
 			htmlElement.append(document.importNode(blankJsonAddFieldListItem.content,true));
 			htmlElement.lastElementChild.getElementsByClassName("inputkey")[0].value = property;
-			htmlElement.lastElementChild.getElementsByClassName("inputvalue")[0].value = inventory[property];
+			let inputValue = htmlElement.lastElementChild.getElementsByClassName("inputvalue")[0];
+			inputValue.value = inventory[property];
 			htmlElement.lastElementChild.classList.add("listContainerProperty");
+			
+			if(property === "name")	
+			{
+				inputValue.onchange = ()=>{updateSpanName(inputValue)};
+			}
 		}
 		else
 		{

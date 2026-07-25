@@ -1,4 +1,4 @@
-body {
+body, dialog {
 	background-image: url(medevalPaper.png);
 	font-family: "MedievalSharp",cursive;
 }
@@ -21,6 +21,16 @@ font-family: "MedievalSharp",cursive;
 button
 {
 font-family: "MedievalSharp",cursive;
+}
+
+
+.triangleRight {
+	width: 0;
+	height: 0;
+	border-top: 15px solid transparent;
+	border-left: 30px solid #000;
+	border-bottom: 15px solid transparent;
+
 }
 
 .someSpace
@@ -48,14 +58,22 @@ font-family: "MedievalSharp",cursive;
 .gridDisplayRow
 {
 	display: flex;
+	  align-items: center;
+
 	flex-direction:row;
 	flex-wrap: nowrap;
 	margin-top :10px;
 }
 
+
+.topJustify{
+	align-items:start;
+}
+
 .gridDisplayRow label 
 {
 	margin-right :10px;
+	margin-left :10px;
 	text-align: center;
 	padding: 10px;
 }
@@ -225,6 +243,8 @@ font-size:20;
 
 .description {
 	position: relative;
+		border-radius: 6px;
+
 }
 .description span {
 	visibility: hidden;
@@ -376,3 +396,12 @@ table, th, td
 	  font-size: small;
   }
   
+  
+  .obrHighlight
+  {
+	  font-weight:bold;
+  }
+.fillSpace
+{
+	width:100%;
+}

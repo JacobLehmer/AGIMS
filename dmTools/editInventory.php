@@ -119,6 +119,14 @@ foreach($currentInventory->items  as $item){
 		updateJsonAjaxRefreshPage(currentInventoryObject,oldFilename,"<?php echo $_REQUEST['inventory'] ?>"+".json");
 	}
 	
+	function clearInventory()
+	{
+		var oldFilename =  "<?php echo $currentInventoryPath?>";
+
+		currentInventoryObject.items = [];
+		currentInventoryObject.capacity = parseInt(capacityField.value);
+		updateJsonAjaxRefreshPage(currentInventoryObject,oldFilename,"<?php echo $_REQUEST['inventory'] ?>"+".json");
+	}
 
 	function addTemplateJsonObjectLootList(element)
 	{

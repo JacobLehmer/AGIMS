@@ -29,6 +29,7 @@ if(isset($_SESSION['currentCharacter']))
 <label for='effectSelect'>Effect</label>
 <select id='effectSelect' onchange='updateFromEffectSelect()'>
 	<option default value='wound' data-whatCost=1>Wound</option>
+	<option value='empower' data-whatCost=1>Empower Attack</option>
 	<option value='heal' data-whatCost=1>Heal</option>
 	<option value='restore' data-whatCost=10>Restore</option>
 	<option value='ressurect' data-whatCost=100>Ressurect</option>
@@ -130,7 +131,8 @@ if(isset($_SESSION['currentCharacter']))
 	
 	var descriptionPack = 
 	{
-		'wound':"This spell will do direct damage. The exact nature of the damage is left up to the caster. Fire,Frost,Force, and a Magically Enhanced Rock will all be a wound.",
+		'wound':"This spell will do direct damage. The exact nature of the damage is left up to the caster. Fire,Frost, and Forcewill all be a wound.",
+		'empower':"This spell will empower a ranged or melee attack, the effects of the spell are in addition to all other effects from the attack",
 		'heal':"This spell will heal wounds based on intensity. Some enemies may recieve the opposite effect. This does not heal status conditions",
 		'restore':"This spell will fix a single status condition per intensity, a missing limb is 5 status conditions",
 		'ressurect':"This spell will cleanly ressurect a dead sapient creature from it's corpse, intensity is days since death. If the dead creature does not wish to return to the living a husk will be created instead",

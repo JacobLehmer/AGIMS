@@ -24,7 +24,7 @@ $inventories =  json_decode(file_get_contents($_SESSION['defaultCampaignDirector
 
 ?>
 
-<div class="gridDisplayRow">
+<div class="topJustify gridDisplayRow ">
 
 <div class="mainSection ">
 <h2>Current Inventories</h2>

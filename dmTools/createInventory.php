@@ -22,12 +22,17 @@
 
 <script>
 
+
 let ajaxRequestsTemplates = [];
 let ajaxRequestsLootLists = [];
 let templates = [];
 let recursiveLinkedLootLists = [];
-let lootList;
+let lootList = {name:"",capacity:"",type:"",items:[]};
 let newInventory;
+let currentlyPopulatingLootList = false;
+let ajaxRequestsCreated = 0;
+let ajaxRequestsConcluded = 0;
+
 
 function clearInventory()
 {
@@ -45,6 +50,7 @@ function createNewInventory()
 
 function populateLootList()
 {
+
 	//create basic inventory from template
 	//populate with different params
 	if(newInventory.name == undefined)
@@ -100,6 +106,7 @@ function populateLootList()
 		}
 	}
 	populateInventory(newInventory,InventoryDisplay);
+	currentlyPopulatingLootList = false;
 }
 
 function addItemToInventoryData(template)
@@ -157,20 +164,8 @@ function getTemplate(templateName)
 
 function checkRequests()
 {
-	for(const request of ajaxRequestsTemplates)
-	{
-		if(request.status == 0) return false;
-	}
-	
-	for(const request of ajaxRequestsLootLists)
-	{
-		if(request.status == 0) return false;
-	}
-	
-	return true;
+	return ajaxRequestsCreated == ajaxRequestsConcluded;
 }
-
-
 
 function checkTemplates(newTemplate)
 {
@@ -186,41 +181,13 @@ function checkTemplates(newTemplate)
 
 function addTemplate()
 {
+	ajaxRequestsConcluded++;
 	let template = JSON.parse(this.responseText);
 	if(!checkTemplates(template))
 	{
 		templates.push(template);
 	}
-	if(checkRequests())
-	{
-		populateLootList();
-	}
-}
-
-function getAllTemplates()
-{
-	for(const item of lootList.items)
-	{
-		if(item.hasOwnProperty('template'))
-		{
-			let ajaxRequest = new XMLHttpRequest();
-			ajaxRequest.open("POST","dmTools/findTemplate.php");
-			ajaxRequest.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
-			ajaxRequest.onloadend = addTemplate;
-			ajaxRequest.send("template="+item.template);
-			ajaxRequestsTemplates.push(ajaxRequest);
-		}
-		else if(item.hasOwnProperty('lootList') && !recursiveLinkedLootLists.includes(item.lootList))
-		{
-			recursiveLinkedLootLists.push(item.lootList);
-			let ajaxRequest = new XMLHttpRequest();
-			ajaxRequest.open("POST","dmTools/readLootListFile.php");
-			ajaxRequest.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
-			ajaxRequest.onloadend = applyInfoRecursive;
-			ajaxRequest.send("lootList="+item.lootList);
-			ajaxRequestsLootLists.push(ajaxRequest);
-		}
-	}
+	
 	if(checkRequests())
 	{
 		populateLootList();
@@ -234,63 +201,87 @@ function getAllTemplatesAddAllItems(lootListIn)
 		if(item.hasOwnProperty('template'))
 		{
 			let ajaxRequest = new XMLHttpRequest();
+			ajaxRequestsTemplates.push(ajaxRequest);
 			ajaxRequest.open("POST","dmTools/findTemplate.php");
 			ajaxRequest.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
 			ajaxRequest.onloadend = addTemplate;
+			ajaxRequestsCreated ++;
+
 			ajaxRequest.send("template="+item.template);
-			ajaxRequestsTemplates.push(ajaxRequest);
 			
 		}
 		else if(item.hasOwnProperty('lootList') && !recursiveLinkedLootLists.includes(item.lootList))
 		{
 			recursiveLinkedLootLists.push(item.lootList);
 			let ajaxRequest = new XMLHttpRequest();
+			ajaxRequestsLootLists.push(ajaxRequest);
 			ajaxRequest.open("POST","dmTools/readLootListFile.php");
 			ajaxRequest.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
 			ajaxRequest.onloadend = applyInfoRecursive;
+			ajaxRequestsCreated ++;
+
 			ajaxRequest.send("lootList="+item.lootList);
-			ajaxRequestsLootLists.push(ajaxRequest);
 		}
 		
 		lootList.items.push(item);
 		
 	}
-	if(checkRequests())
-	{
-		populateLootList();
-	}
+
 }
 
 function addElementsFromLootList(element)
 {
-	clearInventory();
 	const ajaxRequest = new XMLHttpRequest();
 	ajaxRequest.open("POST","dmTools/readLootListFile.php");
 	ajaxRequest.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
 	ajaxRequest.onloadend = applyInfo;
+	ajaxRequestsCreated ++;
 	ajaxRequest.send("lootList="+element.value);
 }
 
 function createNewFromLootList(element)
 {
+	if(currentlyPopulatingLootList) return;
+	currentlyPopulatingLootList = true;
 	newInventory = {};
 	addElementsFromLootList(element);
 }
 
 function applyInfoRecursive()
 {
+	ajaxRequestsConcluded ++;
 	let newLootList = JSON.parse(this.responseText);
 	getAllTemplatesAddAllItems(newLootList);
+	
+	
+	if(checkRequests())
+	{
+		populateLootList();
+	}
 }
 
 function applyInfo()
 {
+	ajaxRequestsConcluded ++;
+	clearInventory();
 	ajaxRequestsLootLists = [];
 	ajaxRequestsTemplates = [];
 	recursiveLinkedLootLists = [];
-	lootList = JSON.parse(this.responseText);
-	recursiveLinkedLootLists.push(lootList.name);
-	getAllTemplates();
+	lootList = {name:"",capacity:"",type:"",items:[]};
+	
+	let thisLootList = JSON.parse(this.responseText);
+	lootList['name'] = thisLootList.name;
+	lootList['type'] = thisLootList.type;
+	lootList['capacity'] = thisLootList.capacity;
+	recursiveLinkedLootLists.push(thisLootList.name);
+	getAllTemplatesAddAllItems(thisLootList);
+	
+	if(checkRequests())
+	{
+		populateLootList();
+	}
+	
+	//getAllTemplates();
 }
 
 function sendInventory(inventory)

@@ -6,7 +6,7 @@ $searchedList = $_REQUEST['lootList'];
 //scan through all the directories
 
 function scanLootListDirForLootList($dir,$name)
-{
+{	
 	global $searchedList;
 
 	if ($dh = opendir($dir)){

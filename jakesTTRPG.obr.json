@@ -1,0 +1,148 @@
+[
+    {
+        "tags": [
+            "universal"
+        ],
+        "name": "Default Normal",
+        "wounds": "1",
+        "speed": "6",
+        "whats": "0",
+        "meleeAttack": "4",
+        "rangedAttack": "4",
+        "magic": "0",
+        "body": "4",
+        "mind": "4",
+        "agility": "4",
+        "creativity": "4",
+        "problemSolving": "4",
+        "social": "4",
+        "armorSave": "2",
+        "carryCapacity": "80"
+    },
+	{
+		"tags": [
+            "neutral",
+            "humanoid",
+            "townsfolk"
+        ],
+        "copyFrom": [
+            "Default Normal"
+        ],
+        "name": "Person"
+	},
+	{
+		"tags": [
+            "neutral",
+            "animal"
+        ],
+        "copyFrom": [
+            "Default Normal"
+        ],
+        "name": "Giant spider",
+		"meleeAttack":"5",
+		"rangedAttack":"5",
+		"armorSave":"1",
+		"carryCapacity":"25",
+		"additionals":"Spit Venom: Once per combat make a ranged attack(4 inches) that forces a body save, on a failure target becomes envenomed, moving towards paralysis. Can make agility saves instead of armor saves. No Difficult terrain modifiers due to verticality or webs"
+	},
+	{
+		"tags": [
+            "neutral",
+            "animal"
+        ],
+        "copyFrom": [
+            "Default Normal"
+        ],
+        "name": "Gargantuan spider",
+		"wounds":"6",
+		"meleeAttack":"5",
+		"rangedAttack":"5",
+		"armorSave":"1",
+		"carryCapacity":"125",
+		"additionals":"Gets 4 normal melee attacks. Spit Venom: as an extra attack make a ranged attack(4 inches) that forces a body save, on a failure target becomes envenomed, moving towards paralysis. Can make agility saves instead of armor saves. No Difficult terrain modifiers due to verticality or webs"
+	},
+    {
+        "tags": [
+            "enemy",
+            "humanoid",
+            "goblinoid"
+        ],
+        "copyFrom": [
+            "Default Normal"
+        ],
+        "name": "Basic Goblin",
+        "speed": "5",
+        "body": "5",
+        "mind": "3",
+        "armorSave": "3",
+        "additionals": "These stats are dependant on goblin equipment"
+    },
+	{
+		"tags": [
+            "enemy",
+            "humanoid",
+            "goblinoid"
+        ],
+        "copyFrom": [
+            "Basic Goblin"
+        ],
+        "name": "Elite Goblin",
+		"meleeAttack":"5",
+		"rangedAttack":"5",
+        "speed": "6",
+        "body": "5",
+        "mind": "3",
+        "armorSave": "4",
+        "additionals": "These stats are dependant on goblin equipment"
+	},
+	{
+		"tags": [
+            "enemy",
+            "humanoid",
+            "goblinoid"
+        ],
+        "copyFrom": [
+            "Basic Goblin"
+        ],
+        "name": "Weak Goblin",
+		"meleeAttack":"3",
+		"rangedAttack":"3",
+        "speed": "4",
+        "body": "4",
+        "mind": "2",
+        "armorSave": "2",
+        "additionals": "These stats are dependant on goblin equipment"
+	},
+	{
+		"tags": [
+            "enemy",
+            "undead",
+			"skeletonoid"
+            
+        ],
+        "copyFrom": [
+            "Weak Goblin"
+        ],
+        "name": "Skeleton",
+        "body": "7",
+        "mind": "2",
+        "armorSave": "3"
+	},
+	{
+		"tags": [
+            "enemy",
+            "undead",
+			"spectreoid"
+            
+        ],
+        "copyFrom": [
+            "Elite Goblin"
+        ],
+        "name": "Ghost",
+        "body": "10",
+        "mind": "1",
+		"speed":"12",
+        "armorSave": "10",
+		"additionals": "Can move through terrain and models"
+	}
+]

@@ -12,7 +12,8 @@
 		],
 		"category": "Apocalypse",
 		"subcategory": "",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"finality"
 	},
 	{
 		"TraitName": "Improve Ranged Attack",
@@ -21,6 +22,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"rangedBuffStats"
 	},
 	{
 		"TraitName": "More Improve Ranged Attack",
@@ -31,6 +33,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"rangedBuffStats"
 	},
 	{
 		"TraitName": "Attack in melee",
@@ -39,6 +42,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Melee Archer"
 	},
 	{
 		"TraitName": "Disengage",
@@ -49,6 +53,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Melee Archer"
 	},
 	{
 		"TraitName": "Ignore Cover",
@@ -57,6 +62,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Sharpshooter"
 	},
 	{
 		"TraitName": "Negate Cover",
@@ -68,6 +74,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Sharpshooter"
 	},
 	{
 		"TraitName": "Chastise Cover",
@@ -79,6 +86,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Sharpshooter"
 	},
 	{
 		"TraitName": "Violent Intution",
@@ -90,6 +98,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Sharpshooter"
 	},
 	{
 		"TraitName": "Extra ranged attack",
@@ -98,6 +107,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Quick Shot"
 	},
 	{
 		"TraitName": "Second Extra ranged attack",
@@ -109,6 +119,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Quick Shot"
 	},
 	{
 		"TraitName": "Third Extra ranged attack",
@@ -120,10 +131,11 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Quick Shot"
 	},
 	{
 		"TraitName": "Mow them down",
-		"Description": "Ranged attacks no limited by range, ignoring all cover.",
+		"Description": "Gain 2 ranged attacks for every model in a targeted unit",
 		"Requirements": [
 			"Third Extra ranged attack",
 			"6 Ranged Attack"
@@ -131,6 +143,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Quick Shot"
 	},
 	{
 		"TraitName": "Increased Damage",
@@ -139,6 +152,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Ranged Weakpoints"
 	},
 	{
 		"TraitName": "Weakpoints",
@@ -150,6 +164,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Ranged Weakpoints"
 	},
 	{
 		"TraitName": "Staggering Draw",
@@ -161,6 +176,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Ranged Weakpoints"
 	},
 	{
 		"TraitName": "Incredible Ammunition",
@@ -172,6 +188,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Ranged Weakpoints"
 	},
 	{
 		"TraitName": "Bullseye",
@@ -180,6 +197,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Accuracy"
 	},
 	{
 		"TraitName": "Hit the apple",
@@ -191,6 +209,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Accuracy"
 	},
 	{
 		"TraitName": "Split the card",
@@ -202,6 +221,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Accuracy"
 	},
 	{
 		"TraitName": "Aiming is unecessary",
@@ -213,6 +233,7 @@
 		"category": "Combat",
 		"subcategory": "Offense",
 		"subsubcategory": "Ranged"
+		,"row":"Accuracy"
 	},
 	{
 		"TraitName": "Blot out the sun",
@@ -225,7 +246,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Ranged"
+		"subsubcategory": "Ranged",
+		"row":"Pinnacle of Ranged"
 	},
 	{
 		"TraitName": "The only shot that mattered",
@@ -235,7 +257,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Ranged"
+		"subsubcategory": "Ranged",
+		"row":"Pinnacle of Ranged"
 	},
 	{
 		"TraitName": "Roofs will not save you",
@@ -245,7 +268,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Ranged"
+		"subsubcategory": "Ranged",
+		"row":"Pinnacle of Ranged"
 	},
 	{
 		"TraitName": "Shatter the Sky",
@@ -255,7 +279,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Ranged"
+		"subsubcategory": "Ranged",
+		"row":"Pinnacle of Ranged"
 	},
 	{
 		"TraitName": "Reroll Attacks",
@@ -263,7 +288,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Reliable Arm"
 	},
 	{
 		"TraitName": "Seriously Reroll Attacks",
@@ -274,7 +300,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Reliable Arm"
 	},
 	{
 		"TraitName": "Stupendiously Reroll Attacks",
@@ -285,7 +312,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Reliable Arm"
 	},
 	{
 		"TraitName": "Perfectly reliable accuracy",
@@ -296,7 +324,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Reliable Arm"
 	},
 	{
 		"TraitName": "+1 to AP",
@@ -304,7 +333,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Melee Precision"
 	},
 	{
 		"TraitName": "More +2 to AP",
@@ -315,7 +345,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Melee Precision"
 	},
 	{
 		"TraitName": "Even more +4 to AP",
@@ -326,7 +357,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Melee Precision"
 	},
 	{
 		"TraitName": "Devestating Charge",
@@ -337,7 +369,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Melee Precision"
 	},
 	{
 		"TraitName": "Improve Melee Attack",
@@ -345,7 +378,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Improve Melee Attack"
 	},
 	{
 		"TraitName": "More Improve Melee Attack",
@@ -355,7 +389,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Improve Melee Attack"
 	},
 	{
 		"TraitName": "+1 Damage",
@@ -363,7 +398,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Raw Strength"
 	},
 	{
 		"TraitName": "More Damage",
@@ -374,7 +410,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Raw Strength"
 	},
 	{
 		"TraitName": "Incredible Damage",
@@ -385,7 +422,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Raw Strength"
 	},
 	{
 		"TraitName": "Cataclysmic Cleave",
@@ -396,7 +434,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Raw Strength"
 	},
 	{
 		"TraitName": "Merciless Juggernaut",
@@ -409,7 +448,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Pinnacle of Melee"
 	},
 	{
 		"TraitName": "Execution",
@@ -419,7 +459,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Pinnacle of Melee"
 	},
 	{
 		"TraitName": "Living Engine of Destruction",
@@ -429,7 +470,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Pinnacle of Melee"
 	},
 	{
 		"TraitName": "Earthquake",
@@ -439,37 +481,41 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Pinnacle of Melee"
 	},
 	{
-		"TraitName": "+2\" to Charge",
-		"Description": "+2\" to making a charge attack.",
+		"TraitName": "+2 inches to Charge",
+		"Description": "+2 inches to making a charge attack.",
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Headstrong Agression"
 	},
 	{
 		"TraitName": "Greater Charge",
-		"Description": "additonal 4\" to making a charge attack.",
+		"Description": "additonal 4 inches to making a charge attack.",
 		"Requirements": [
-			"+2\" to Charge",
+			"+2 inches to Charge",
 			"4 Melee Attack"
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Headstrong Agression"
 	},
 	{
 		"TraitName": "Greatest Charge",
-		"Description": "additional 8\" to making a charge attack.",
+		"Description": "additional 8 inches to making a charge attack.",
 		"Requirements": [
 			"Greater Charge",
 			"5 Melee Attack"
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Headstrong Agression"
 	},
 	{
 		"TraitName": "Delerious Disengage",
@@ -480,7 +526,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Headstrong Agression"
 	},
 	{
 		"TraitName": "Extra melee Attack",
@@ -488,7 +535,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Rapid Strikes"
 	},
 	{
 		"TraitName": "Second Extra melee Attack",
@@ -499,7 +547,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Rapid Strikes"
 	},
 	{
 		"TraitName": "Third Extra melee Attack",
@@ -510,7 +559,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Rapid Strikes"
 	},
 	{
 		"TraitName": "Flurry of Blows",
@@ -521,7 +571,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Rapid Strikes"
 	},
 	{
 		"TraitName": "Block +2 Armor",
@@ -529,7 +580,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Block"
 	},
 	{
 		"TraitName": "Additonal +4 Armor",
@@ -539,7 +591,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Melee"
+		"subsubcategory": "Melee",
+		"row":"Block"
 	},
 	{
 		"TraitName": "Improve Agility",
@@ -547,7 +600,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Speed"
+		"subsubcategory": "Speed",
+		"row":"Improve Agility"
 	},
 	{
 		"TraitName": "More Improve Agility",
@@ -557,37 +611,41 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Speed"
+		"subsubcategory": "Speed",
+		"row":"Improve Agility"
 	},
 	{
-		"TraitName": "+2\" movement",
-		"Description": "Always have +2\" of movement",
+		"TraitName": "+2 inches movement",
+		"Description": "Always have +2 inches of movement",
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Speed"
+		"subsubcategory": "Speed",
+		"row":"Rapid Movement"
 	},
 	{
 		"TraitName": "Fantastic speed",
-		"Description": "have an Additional +4\" of movement",
+		"Description": "have an Additional +4 inches of movement",
 		"Requirements": [
-			"+2\" movement",
+			"+2 inches movement",
 			"4 Agility"
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Speed"
+		"subsubcategory": "Speed",
+		"row":"Rapid Movement"
 	},
 	{
 		"TraitName": "Impossible speed",
-		"Description": "have an Additional +8\" of movement",
+		"Description": "have an Additional +8 inches of movement",
 		"Requirements": [
 			"Fantastic speed",
 			"5 Agility"
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Speed"
+		"subsubcategory": "Speed",
+		"row":"Rapid Movement"
 	},
 	{
 		"TraitName": "Incorporeal Movement",
@@ -598,7 +656,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Speed"
+		"subsubcategory": "Speed",
+		"row":"Rapid Movement"
 	},
 	{
 		"TraitName": "Dash",
@@ -606,7 +665,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Speed"
+		"subsubcategory": "Speed",
+		"row":"Dashing"
 	},
 	{
 		"TraitName": "Impossible Dash",
@@ -617,7 +677,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Speed"
+		"subsubcategory": "Speed",
+		"row":"Dashing"
 	},
 	{
 		"TraitName": "Improve Magic",
@@ -625,7 +686,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"Improve Magic"
 	},
 	{
 		"TraitName": "Improve Magic Again",
@@ -635,7 +697,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"Improve Magic"
 	},
 	{
 		"TraitName": "Almost Double What",
@@ -643,7 +706,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"Increase Whats"
 	},
 	{
 		"TraitName": "Triple What",
@@ -654,7 +718,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"Increase Whats"
 	},
 	{
 		"TraitName": "Five times the whats",
@@ -665,7 +730,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"Increase Whats"
 	},
 	{
 		"TraitName": "Whats from the what",
@@ -676,7 +742,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"Increase Whats"
 	},
 	{
 		"TraitName": "Destruction",
@@ -684,7 +751,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"violent explostion"
 	},
 	{
 		"TraitName": "Obliteration",
@@ -695,7 +763,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"violent explostion"
 	},
 	{
 		"TraitName": "Desolation",
@@ -706,7 +775,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"violent explostion"
 	},
 	{
 		"TraitName": "Annihilation",
@@ -717,7 +787,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"violent explostion"
 	},
 	{
 		"TraitName": "Armor Affinity",
@@ -725,7 +796,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"magicAndArmor"
 	},
 	{
 		"TraitName": "Second Skin",
@@ -736,7 +808,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"magicAndArmor"
 	},
 	{
 		"TraitName": "Teleport",
@@ -744,7 +817,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"teleporting"
 	},
 	{
 		"TraitName": "Long Range Teleport",
@@ -755,7 +829,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"teleporting"
 	},
 	{
 		"TraitName": "Cross Country Teleport",
@@ -766,7 +841,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"teleporting"
 	},
 	{
 		"TraitName": "Inter Continental Ballistic Teleport",
@@ -777,7 +853,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"teleporting"
 	},
 	{
 		"TraitName": "Animate Dead",
@@ -785,7 +862,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"necromancy"
 	},
 	{
 		"TraitName": "See through their eyes, Hear through their ears",
@@ -796,7 +874,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"necromancy"
 	},
 	{
 		"TraitName": "Cruel vestige of life",
@@ -807,7 +886,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"necromancy"
 	},
 	{
 		"TraitName": "Undead Legions",
@@ -818,7 +898,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"necromancy"
 	},
 	{
 		"TraitName": "Summon",
@@ -826,7 +907,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"conjuring"
 	},
 	{
 		"TraitName": "Sustained Allies",
@@ -837,7 +919,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"conjuring"
 	},
 	{
 		"TraitName": "Ally of Deamons",
@@ -848,7 +931,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"conjuring"
 	},
 	{
 		"TraitName": "Friends Forever",
@@ -859,7 +943,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"conjuring"
 	},
 	{
 		"TraitName": "See through time",
@@ -872,7 +957,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"magicEndgame"
 	},
 	{
 		"TraitName": "We go together",
@@ -882,7 +968,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"magicEndgame"
 	},
 	{
 		"TraitName": "Gateways to imagination",
@@ -892,7 +979,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"magicEndgame"
 	},
 	{
 		"TraitName": "Witness the unknowable",
@@ -902,7 +990,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Offense",
-		"subsubcategory": "Magic"
+		"subsubcategory": "Magic",
+		"row":"magicEndgame"
 	},
 	{
 		"TraitName": "Improve Body",
@@ -910,7 +999,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"improve body"
 	},
 	{
 		"TraitName": "Improve Body More",
@@ -920,7 +1010,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"improve body"
 	},
 	{
 		"TraitName": "Legendary Constitution",
@@ -933,7 +1024,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"perfect being"
 	},
 	{
 		"TraitName": "Invulnerable",
@@ -943,7 +1035,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"perfect being"
 	},
 	{
 		"TraitName": "Unmovable",
@@ -953,7 +1046,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"perfect being"
 	},
 	{
 		"TraitName": "Perfect Being",
@@ -963,7 +1057,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"perfect being"
 	},
 	{
 		"TraitName": "Stocky",
@@ -971,7 +1066,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"increase health"
 	},
 	{
 		"TraitName": "Healthy",
@@ -982,7 +1078,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"increase health"
 	},
 	{
 		"TraitName": "Robust",
@@ -993,7 +1090,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"increase health"
 	},
 	{
 		"TraitName": "Magnanamous",
@@ -1004,7 +1102,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"increase health"
 	},
 	{
 		"TraitName": "Agility Save",
@@ -1012,7 +1111,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"Nimble"
 	},
 	{
 		"TraitName": "Incredibly Nimble",
@@ -1022,7 +1122,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"Nimble"
 	},
 	{
 		"TraitName": "+1 to Armor",
@@ -1030,7 +1131,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"Armor"
 	},
 	{
 		"TraitName": "Tough",
@@ -1041,7 +1143,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"Armor"
 	},
 	{
 		"TraitName": "Armored",
@@ -1052,7 +1155,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"Armor"
 	},
 	{
 		"TraitName": "Indestructible",
@@ -1063,7 +1167,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"Armor"
 	},
 	{
 		"TraitName": "Reroll Saves",
@@ -1071,7 +1176,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Defense",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"saves"
 	},
 	{
 		"TraitName": "Improve Mind",
@@ -1079,7 +1185,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"studying"
 	},
 	{
 		"TraitName": "Improve Mind More",
@@ -1089,7 +1196,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"studying"
 	},
 	{
 		"TraitName": "And the world loves me",
@@ -1102,7 +1210,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"ultimate mind"
 	},
 	{
 		"TraitName": "But the world hates itself",
@@ -1112,7 +1221,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"ultimate mind"
 	},
 	{
 		"TraitName": "Material concerns",
@@ -1122,7 +1232,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"ultimate mind"
 	},
 	{
 		"TraitName": "Bend to my will",
@@ -1132,7 +1243,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": ""
+		"subsubcategory": "",
+		"row":"ultimate mind"
 	},
 	{
 		"TraitName": "Heal",
@@ -1140,7 +1252,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": "Medical"
+		"subsubcategory": "Medical",
+		"row":"healing"
 	},
 	{
 		"TraitName": "Ressurection",
@@ -1151,7 +1264,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": "Medical"
+		"subsubcategory": "Medical",
+		"row":"healing"
 	},
 	{
 		"TraitName": "Recall",
@@ -1162,7 +1276,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": "Medical"
+		"subsubcategory": "Medical",
+		"row":"healing"
 	},
 	{
 		"TraitName": "Together we stand",
@@ -1173,7 +1288,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": "Medical"
+		"subsubcategory": "Medical",
+		"row":"healing"
 	},
 	{
 		"TraitName": "Wide Area",
@@ -1181,7 +1297,8 @@
 		"Requirements": [],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": "Blocking"
+		"subsubcategory": "Blocking",
+		"row":"covering"
 	},
 	{
 		"TraitName": "Engaugment",
@@ -1192,7 +1309,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": "Blocking"
+		"subsubcategory": "Blocking",
+		"row":"covering"
 	},
 	{
 		"TraitName": "Reactions",
@@ -1203,7 +1321,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": "Blocking"
+		"subsubcategory": "Blocking",
+		"row":"covering"
 	},
 	{
 		"TraitName": "Simply massive",
@@ -1214,7 +1333,8 @@
 		],
 		"category": "Combat",
 		"subcategory": "Support",
-		"subsubcategory": "Blocking"
+		"subsubcategory": "Blocking",
+		"row":"covering"
 	},
 	{
 		"TraitName": "Double Cover",
@@ -1223,6 +1343,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Blocking"
+		,"row":"tactical hiding"
 	},
 	{
 		"TraitName": "Magical Shield",
@@ -1231,6 +1352,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Blocking"
+		,"row":"magical shield"
 	},
 	{
 		"TraitName": "Semi opaque",
@@ -1242,6 +1364,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Blocking"
+		,"row":"magical shield"
 	},
 	{
 		"TraitName": "Unnoticed",
@@ -1253,6 +1376,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Blocking"
+		,"row":"magical shield"
 	},
 	{
 		"TraitName": "Incredible Barrier",
@@ -1264,6 +1388,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Blocking"
+		,"row":"magical shield"
 	},
 	{
 		"TraitName": "Damage on move past",
@@ -1272,6 +1397,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Guardian"
 	},
 	{
 		"TraitName": "Slow the enemy",
@@ -1280,6 +1406,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Barrier"
 	},
 	{
 		"TraitName": "HALT",
@@ -1290,6 +1417,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Barrier"
 	},
 	{
 		"TraitName": "Counter Spell",
@@ -1298,6 +1426,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Antimage"
 	},
 	{
 		"TraitName": "Antimagical",
@@ -1309,6 +1438,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Antimage"
 	},
 	{
 		"TraitName": "Begone Foul Creature",
@@ -1320,6 +1450,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Antimage"
 	},
 	{
 		"TraitName": "Blank Their Minds",
@@ -1331,6 +1462,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Antimage"
 	},
 	{
 		"TraitName": "Reactive Charge",
@@ -1339,6 +1471,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Reactive Charge"
 	},
 	{
 		"TraitName": "Magical Target",
@@ -1347,6 +1480,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Center of attention"
 	},
 	{
 		"TraitName": "+2 Armor",
@@ -1358,6 +1492,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Center of attention"
 	},
 	{
 		"TraitName": "Incredible Durability",
@@ -1369,6 +1504,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Center of attention"
 	},
 	{
 		"TraitName": "You have no power here",
@@ -1380,6 +1516,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Center of attention"
 	},
 	{
 		"TraitName": "Always in Front",
@@ -1388,6 +1525,7 @@
 		"category": "Combat",
 		"subcategory": "Support",
 		"subsubcategory": "Intercession"
+		,"row":"Ordering"
 	},
 	{
 		"TraitName": "Economic Incentives",
@@ -1400,6 +1538,7 @@
 		"category": "Non Combat",
 		"subcategory": "",
 		"subsubcategory": ""
+		,"row":"Peaceful end"
 	},
 	{
 		"TraitName": "Incredible Lineage",
@@ -1410,6 +1549,7 @@
 		"category": "Non Combat",
 		"subcategory": "",
 		"subsubcategory": ""
+		,"row":"Peaceful end"
 	},
 	{
 		"TraitName": "Men oxen and goats",
@@ -1420,6 +1560,7 @@
 		"category": "Non Combat",
 		"subcategory": "",
 		"subsubcategory": ""
+		,"row":"Peaceful end"
 	},
 	{
 		"TraitName": "Fabric of Reality",
@@ -1430,6 +1571,7 @@
 		"category": "Non Combat",
 		"subcategory": "",
 		"subsubcategory": ""
+		,"row":"Peaceful end"
 	},
 	{
 		"TraitName": "Improve Creativity",
@@ -1438,6 +1580,7 @@
 		"category": "Non Combat",
 		"subcategory": "Creativity",
 		"subsubcategory": ""
+		,"row":"Improve Creativity"
 	},
 	{
 		"TraitName": "Improve Creativity More",
@@ -1448,6 +1591,7 @@
 		"category": "Non Combat",
 		"subcategory": "Creativity",
 		"subsubcategory": ""
+		,"row":"Improve Creativity"
 	},
 	{
 		"TraitName": "Half Time",
@@ -1456,10 +1600,11 @@
 		"category": "Non Combat",
 		"subcategory": "Creativity",
 		"subsubcategory": ""
+		,"row":"Fabrication Efficiency"
 	},
 	{
 		"TraitName": "Half Material",
-		"Description": "You can make soft things, like armor, blankets, clothes, bags, soft furniture, thatching(etc)",
+		"Description": "Anything you make uses half as much as it normally would",
 		"Requirements": [
 			"Half Time",
 			"4 Creativity"
@@ -1467,10 +1612,11 @@
 		"category": "Non Combat",
 		"subcategory": "Creativity",
 		"subsubcategory": ""
+		,"row":"Fabrication Efficiency"
 	},
 	{
 		"TraitName": "Incredible Quality",
-		"Description": "You can make soft things, like armor, blankets, clothes, bags, soft furniture, thatching(etc)",
+		"Description": "Everything you make is fantastic",
 		"Requirements": [
 			"Half Material",
 			"5 Creativity"
@@ -1478,10 +1624,11 @@
 		"category": "Non Combat",
 		"subcategory": "Creativity",
 		"subsubcategory": ""
+		,"row":"Fabrication Efficiency"
 	},
 	{
 		"TraitName": "Quadruple Production",
-		"Description": "You can make soft things, like armor, blankets, clothes, bags, soft furniture, thatching(etc)",
+		"Description": "Everything you make there is four of now",
 		"Requirements": [
 			"Incredible Quality",
 			"6 Creativity"
@@ -1489,6 +1636,7 @@
 		"category": "Non Combat",
 		"subcategory": "Creativity",
 		"subsubcategory": ""
+		,"row":"Fabrication Efficiency"
 	},
 	{
 		"TraitName": "Softgoods",
@@ -1497,6 +1645,7 @@
 		"category": "Non Combat",
 		"subcategory": "Creativity",
 		"subsubcategory": ""
+		,"row":"Softgoods"
 	},
 	{
 		"TraitName": "Hardgoods",
@@ -1505,6 +1654,7 @@
 		"category": "Non Combat",
 		"subcategory": "Creativity",
 		"subsubcategory": ""
+		,"row":"Hardgoods"
 	},
 	{
 		"TraitName": "Consumables",
@@ -1513,6 +1663,7 @@
 		"category": "Non Combat",
 		"subcategory": "Creativity",
 		"subsubcategory": ""
+		,"row":"Consumables"
 	},
 	{
 		"TraitName": "Spellcrafting",
@@ -1521,6 +1672,7 @@
 		"category": "Non Combat",
 		"subcategory": "Creativity",
 		"subsubcategory": ""
+		,"row":"Spellcrafting"
 	},
 	{
 		"TraitName": "Enchanting",
@@ -1529,6 +1681,7 @@
 		"category": "Non Combat",
 		"subcategory": "Creativity",
 		"subsubcategory": ""
+		,"row":"Enchanting"
 	},
 	{
 		"TraitName": "Strong Back",
@@ -1537,6 +1690,7 @@
 		"category": "Non Combat",
 		"subcategory": "Logistics",
 		"subsubcategory": ""
+		,"row":"Strong back"
 	},
 	{
 		"TraitName": "Quick Sleeper",
@@ -1545,6 +1699,7 @@
 		"category": "Non Combat",
 		"subcategory": "Logistics",
 		"subsubcategory": ""
+		,"row":"Quick Sleeper"
 	},
 	{
 		"TraitName": "Light Sleeper",
@@ -1553,6 +1708,7 @@
 		"category": "Non Combat",
 		"subcategory": "Logistics",
 		"subsubcategory": ""
+		,"row":"Light Sleeper"
 	},
 	{
 		"TraitName": "Improved Foraging",
@@ -1561,6 +1717,7 @@
 		"category": "Non Combat",
 		"subcategory": "Logistics",
 		"subsubcategory": ""
+		,"row":"Improved Foraging"
 	},
 	{
 		"TraitName": "Improve Problem Solving",
@@ -1569,6 +1726,8 @@
 		"category": "Non Combat",
 		"subcategory": "Problem Solving",
 		"subsubcategory": ""
+		,"row":"Improve Problem Solving"
+
 	},
 	{
 		"TraitName": "Improve Problem Solving More",
@@ -1579,6 +1738,7 @@
 		"category": "Non Combat",
 		"subcategory": "Problem Solving",
 		"subsubcategory": ""
+		,"row":"Improve Problem Solving"
 	},
 	{
 		"TraitName": "Eureka",
@@ -1587,6 +1747,7 @@
 		"category": "Non Combat",
 		"subcategory": "Problem Solving",
 		"subsubcategory": ""
+		,"row":"Amazing Deduction"
 	},
 	{
 		"TraitName": "Hidden Compartment",
@@ -1598,6 +1759,7 @@
 		"category": "Non Combat",
 		"subcategory": "Problem Solving",
 		"subsubcategory": ""
+		,"row":"Amazing Deduction"
 	},
 	{
 		"TraitName": "I see what is happening",
@@ -1609,6 +1771,7 @@
 		"category": "Non Combat",
 		"subcategory": "Problem Solving",
 		"subsubcategory": ""
+		,"row":"Amazing Deduction"
 	},
 	{
 		"TraitName": "Lets not go that way",
@@ -1620,6 +1783,7 @@
 		"category": "Non Combat",
 		"subcategory": "Problem Solving",
 		"subsubcategory": ""
+		,"row":"Amazing Deduction"
 	},
 	{
 		"TraitName": "Lock Picking",
@@ -1628,6 +1792,7 @@
 		"category": "Non Combat",
 		"subcategory": "Problem Solving",
 		"subsubcategory": ""
+		,"row":"Lock Picking"
 	},
 	{
 		"TraitName": "History",
@@ -1636,6 +1801,7 @@
 		"category": "Non Combat",
 		"subcategory": "Problem Solving",
 		"subsubcategory": ""
+		,"row":"History"
 	},
 	{
 		"TraitName": "Machinery",
@@ -1644,6 +1810,7 @@
 		"category": "Non Combat",
 		"subcategory": "Problem Solving",
 		"subsubcategory": ""
+		,"row":"Machinery"
 	},
 	{
 		"TraitName": "Paperwork",
@@ -1652,6 +1819,7 @@
 		"category": "Non Combat",
 		"subcategory": "Problem Solving",
 		"subsubcategory": ""
+		,"row":"Paperwork"
 	},
 	{
 		"TraitName": "Improve Society",
@@ -1660,6 +1828,7 @@
 		"category": "Non Combat",
 		"subcategory": "Society",
 		"subsubcategory": ""
+		,"row":"Improve Society"
 	},
 	{
 		"TraitName": "Improve Society More",
@@ -1670,6 +1839,7 @@
 		"category": "Non Combat",
 		"subcategory": "Society",
 		"subsubcategory": ""
+		,"row":"Improve Society"
 	},
 	{
 		"TraitName": "Motivating presents",
@@ -1678,6 +1848,7 @@
 		"category": "Non Combat",
 		"subcategory": "Society",
 		"subsubcategory": ""
+		,"row":"Final Society"
 	},
 	{
 		"TraitName": "Master Negotiator",
@@ -1689,6 +1860,7 @@
 		"category": "Non Combat",
 		"subcategory": "Society",
 		"subsubcategory": ""
+		,"row":"Final Society"
 	},
 	{
 		"TraitName": "You have more, dont you",
@@ -1700,6 +1872,7 @@
 		"category": "Non Combat",
 		"subcategory": "Society",
 		"subsubcategory": ""
+		,"row":"Final Society"
 	},
 	{
 		"TraitName": "Cant lie to me",
@@ -1711,6 +1884,7 @@
 		"category": "Non Combat",
 		"subcategory": "Society",
 		"subsubcategory": ""
+		,"row":"Final Society"
 	},
 	{
 		"TraitName": "Intimidation",
@@ -1719,6 +1893,7 @@
 		"category": "Non Combat",
 		"subcategory": "Society",
 		"subsubcategory": ""
+		,"row":"Intimidation"
 	},
 	{
 		"TraitName": "Charm",
@@ -1727,6 +1902,7 @@
 		"category": "Non Combat",
 		"subcategory": "Society",
 		"subsubcategory": ""
+		,"row":"Intimidation"
 	},
 	{
 		"TraitName": "Deception",
@@ -1735,6 +1911,7 @@
 		"category": "Non Combat",
 		"subcategory": "Society",
 		"subsubcategory": ""
+		,"row":"Deception"
 	},
 	{
 		"TraitName": "Pick Pocketing",
@@ -1743,6 +1920,7 @@
 		"category": "Non Combat",
 		"subcategory": "Society",
 		"subsubcategory": ""
+		,"row":"Pick Pocketing"
 	},
 	{
 		"TraitName": "Animal Handling",
@@ -1751,6 +1929,7 @@
 		"category": "Non Combat",
 		"subcategory": "Society",
 		"subsubcategory": ""
+		,"row":"Animal Handling"
 	},
 	{
 		"TraitName": "Animal Speaking",
@@ -1761,5 +1940,103 @@
 		"category": "Non Combat",
 		"subcategory": "Society",
 		"subsubcategory": ""
+		,"row":"Intimidation"
+	},
+	{
+		"TraitName": "Empowered Strikes",
+		"Description": "Empower Attack What Cost halved, not affected by armor",
+		"Requirements": [
+			
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+		,"row":"Empowerment"
+	},
+	{
+		"TraitName": "Magical Synergy",
+		"Description": "Empowered attacks improve melee attack or ranged attack by 1",
+		"Requirements": [
+			"5 Melee attack or 5 Ranged attack",
+			"5 Magic",
+			"Magical Inertia"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+		,"row":"Empowerment"
+	},
+	{
+		"TraitName": "Magical Inertia",
+		"Description": "Double Movement Speed After A Magically Empowered Attack",
+		"Requirements": [
+			"4 Melee attack or 4 Ranged attack",
+			"4 Magic",
+			"Empowered Strikes"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+		,"row":"Empowerment"
+	},
+	{
+		"TraitName": "Empowering Overflow",
+		"Description": "Able to cast empower attack with extra attacks",
+		"Requirements": [
+			"6 Melee attack or 6 Ranged attack",
+			"6 Magic",
+			"Magical Synergy"
+		],
+		"category": "Combat",
+		"subcategory": "Offense",
+		"subsubcategory": "Magic"
+		,"row":"Empowerment"
+	},
+	{
+	"TraitName": "Taunting",
+	"Description": "Enemies in engagement range will always attack you",
+	"Requirements": [
+		
+	],
+	"category": "Combat",
+	"subcategory": "Offense",
+	"subsubcategory": "Support"
+	,"row":"Taunting"
+	},
+	{
+	"TraitName": "Agressive Insults",
+	"Description": "Enemies in engagement range suffer -1 to hit",
+	"Requirements": [
+		"Taunting",
+		"4 social"
+	],
+	"category": "Combat",
+	"subcategory": "Offense",
+	"subsubcategory": "Support"
+	,"row":"Taunting"
+	},
+	{
+	"TraitName": "Hurling Insults over the castle walls",
+	"Description": "When on a battlement, able to cause a visible enemy unit within 12 inches to flee",
+	"Requirements": [
+		"Agressive Insults",
+		"5 social"
+	],
+	"category": "Combat",
+	"subcategory": "Offense",
+	"subsubcategory": "Support"
+	,"row":"Taunting"
+	},
+	{
+	"TraitName": "Projected Stupor",
+	"Description": "As an action able to force a unit to make a mind save or be paralyzed",
+	"Requirements": [
+		"Hurling Insults over the castle walls",
+		"6 social"
+	],
+	"category": "Combat",
+	"subcategory": "Offense",
+	"subsubcategory": "Support"
+	,"row":"Taunting"
 	}
 ]
