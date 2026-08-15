@@ -2,6 +2,45 @@
 			<li class="standardBackground"><span class="addtemplateField" onclick="addTemplateField(this);"> Add</span></li>
 </template>
 
+<template id="campaignConfigDisplayTemplate">
+	<div class="standardBackground" data-campaignIndex="0">
+		<div class=" gridDisplayRow">
+			<label>Campaign Name</label>
+			<input type="text" class="campaignNameDisplay usefulWidth" onchange="campaignNameChange(this)"></input>
+		</div>
+		<div class="gridDisplayRow">
+			<label>Visible</label>
+			<input type="checkbox" class="visibleDisplay usefulWidth" onchange="campaignVisibleChange(this)"></input>
+		</div>
+		<div class="gridDisplayRow">
+			<label>Directory</label>
+			<input type="text" class="directoryDisplay usefulWidth" onchange="campaignDirectoryChange(this)"></input>
+		</div>
+		<h3>Characters In Campaign</h3>
+		<div class="gridDisplay characterArea">
+		</div>
+		<button onclick="addNewCharacter(this)">Add New Character</button>
+	</div>
+	<hr>
+</template>
+
+<template id="campaignConfigCharacterDisplayTemplate">
+	<div class="standardBackground" data-characterIndex="0">
+		<div class=" gridDisplayRow">
+			<label>Character Name</label>
+			<input type="text" class="characterNameDisplay usefulWidth" onchange="characterNameChange(this)"></input>
+		</div>
+		<div class="gridDisplayRow">
+			<label>Inventory Path</label>
+			<input type="text" class="inventoryPathDisplay usefulWidth" onchange="inventoryPathChange(this)"></input>
+		</div>
+		<div class="gridDisplayRow">
+			<label>Inventory Name</label>
+			<input type="text" class="inventoryNameDisplay usefulWidth" onchange="inventoryNameChange(this)"></input>
+		</div>
+	</div>
+</template>
+
 <template id="jsonAddNewItemTemplate">
 		<li class="standardBackground"><span class="addtemplateField" onclick="addTemplateJsonObject(this);"> Add</span></li>
 </template>

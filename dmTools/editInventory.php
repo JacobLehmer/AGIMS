@@ -137,7 +137,6 @@ foreach($currentInventory->items  as $item){
 		parentList.append(document.importNode(requestLootListTemplate.content,true));
 		parentList.append(clickable);
 	}
-
 	
 	function addItemToList(item)
 	{

@@ -33,20 +33,30 @@ font-family: "MedievalSharp",cursive;
 
 }
 
+.errorSpace
+{
+	color:red;
+	font-weight:bold;
+}
+
 .someSpace
 {
 	padding:1%;
 	margin:1%;
 	line-height: 160%;
-		width:fit-content;
-
+	width:fit-content;
 }
 
 .standardBackground
 {
 	border: 1px solid black;
 	width:fit-content;
+}
 
+.usefulWidth
+{
+	width:fit-content;
+	min-width:25vw;
 }
 
 .gridDisplay

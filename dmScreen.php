@@ -23,6 +23,10 @@ $inventories =  json_decode(file_get_contents($_SESSION['defaultCampaignDirector
 
 
 ?>
+<div class="topJustify gridDisplayRow ">
+<button onclick="document.location='dmTools/campaignConfiguration.php'">Campaign Setup</button>
+<button onclick="document.location='/onBoardReference.php'">On Board Reference</button>
+</div>
 
 <div class="topJustify gridDisplayRow ">
 

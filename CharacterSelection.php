@@ -6,10 +6,15 @@ include "standardHeader.php";
 
 <html>
 <head>
-  <title>Dungeons and Dragons Inventory Management System</title>
+  <title>Activation Gem Inventory Management System</title>
   <link rel="icon" type="image/x-icon" href="/DDIMSIcon.ico">
 </head>
 <body>
+
+<button onclick="document.location='dmScreen.php'">Game Master Screen</button>
+
+
+<h3>Characters</h3>
 
 <?php
 unset($_SESSION['currentCharacter']);

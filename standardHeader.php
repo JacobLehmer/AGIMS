@@ -1,6 +1,6 @@
 
 <head>
-  <title>Dungeons and Dragons Inventory Management System</title>
+  <title>Activation Gem Inventory Management System</title>
   <link href='https://fonts.googleapis.com/css?family=MedievalSharp' rel='stylesheet'>
   <link rel="icon" type="image/x-icon" href="/DDIMSIcon.ico">
   <link rel="stylesheet" href="/styles/medevalNotebook_Responsive.css">

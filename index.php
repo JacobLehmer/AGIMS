@@ -13,7 +13,6 @@ session_start();
 <body>
 
 <?php
-#Need to scan through campaigns and select the one that is default
 
 $campaigns = json_decode(file_get_contents($DIMMSLocation."/campaigns/campaigns.json"));
 
@@ -33,6 +32,7 @@ if(is_dir($_SESSION['defaultCampaignDirectory']))
 }
 else
 {
+	?><button onclick="document.location='dmScreen.php'">Game Master Screen</button><?php
 	echo "No campaign for today please have the DM default a campaign";
 }
 

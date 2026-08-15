@@ -13,6 +13,8 @@ include 'dmTools/templates.php';
 
 </head>
 <body>
+<button onclick="document.location='/dmScreen.php'">Gm Screen</button>
+
 
 <template id="entryLine">
 	<input type="text" class="data" value=""></input>

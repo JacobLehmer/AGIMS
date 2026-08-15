@@ -1,3 +1,1 @@
-<?php
-$DIMMSLocation = "S:/DnDInventoryManagementSystem";
-?>
+<?php $DIMMSLocation = "S:/DnDInventoryManagementSystem"; ?>
