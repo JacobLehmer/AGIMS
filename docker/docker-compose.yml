@@ -1,0 +1,10 @@
+services:
+  agims:
+    image: agims:latest
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - 8000:8000
+    volumes:
+      - ./data:/data # NOTE: persistent data must be saved here (e.g. the campaign).
